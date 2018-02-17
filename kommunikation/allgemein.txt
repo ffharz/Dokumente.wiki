@@ -1,0 +1,12 @@
+==== Allgemeine Anfragen an den Verein ====
+
+Bitte per Mail an [[harz@freifunk.net]]
+
+Weitere Kontaktmöglichkeiten:
+
+  * [[kommunikation:technik|technische Probleme]]
+  * [[kommunikation:ansprechpartner|lokale Ansprechpartner]]
+  * [[kommunikation:vereinsvorstand|Vereinsvorstand]]
+  * [[presse:start|Presse]]
+
+Alle E-Mails an [[harz@freifunk.net]] sind öffentlich. Sie können also von jedem Abonnenten gelesen werden. Weitere Infos, Anmeldung zum Mitlesen und administrative Verwaltung: [[http://lists.freifunk.net/mailman/listinfo/harz-freifunk.net]]

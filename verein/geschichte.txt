@@ -1,0 +1,14 @@
+====== Geschichte des Vereins ======
+
+Aktuelle Meldungen unter: 
+
+  * [[https://harz.freifunk.net/blog|Blog und Pressemitteilungen]]
+  * [[presse:start|Presseartikel]]
+  * [[https://www.facebook.com/Freifunk.harz|Facebook-Chronik]]
+
+
+ **Januar 2015:** 	Idee der Vereinsgründung und Ausarbeitung der Satzung \\
+ **Februar 2015:** 	Vorbereitung der Aufstellungsversammlung \\
+ **März 2015:**	        Aufstellungsversammlung \\
+ **April 2015:** 	Bestätigung der Gemeinnützigkeit durch das Finanzamt\\
+ **Juni 2015:**         Fertigstellung der Firmware, Fertigstellung des Internetzugangspunktes (Gateway, Vorbereitungen für das Projekt Ballenstedt \\

@@ -1,0 +1,67 @@
+==== 8. FFHarz Treffen vom 05.09.2015 ====
+
+|PAD |[[https://titanpad.com/5n6GxMR2uF]]|
+|Sicherung |[[https://harz.freifunk.net/wp-content/uploads/2015/12/5n6GxMR2uF-latest.html]] |
+
+----
+
+Freifunk Harz Treffen 
+
+Anwesend: Corvin, Max, Thomas, Steffen T.-P., Maik, Steffen S.
+
+Themenvorschläge:
+
+  * SSH Keys für die Router?
+  * Corvin braucht neue Sticker :) > Corvin hat welche erhalten
+  * neue Mabb Broschüren > Corvin bestellt welche
+  * Neues Gateway > besprochen
+  * Projekt Ballenstedt > besprochen
+  * Flyer besprechen > erledigt
+  * Infoveranstaltungen planen?
+
+
+Vorschläge von Thomas S.:
+
+  * DNS, Aufbau eines internen, später möglichst in beiden Richtigungen kontrolliert übergriffigen und kooperativen DNS für harz.freifunk.net. Welcher Server? Welches Interface für die Bedieung? Wer betreut diesen? Wo wird gehostet? Welche Kosten?
+  * Landing-Page für HTTP-Erstzugriff auf harz.freifunk.net? Was nützt sie für die Kommunikation? 1. kurze Dienstevorstellung, 2. Multiplikatorwirkung, 3. rechtliche Wertungen, ...
+  * Vorhandene und mögliche Dienste, sowie unterbundene Dienste im harz.freifunk.net . Ideensammlung, Bestandsaufnahme, Dokumentation?
+  * Street-Poll: "Was ist Freifunk?" mit Videos, die zentral gesammelt werden. Videos sendan an TV, Youtube, eigenen Video-Kanal
+  * und auch beantworten
+  * Youtube? Eigener Streaming-Server für den Harz?
+  * Groupworking-System auswählen, installieren und einrichten. Schulungen für die Mitglieder dafür aufbauen.
+
+Besprochen:
+
+  * Marketing-Flyer werden selber gedruckt > Thomas S. sucht zudem gutes Angebot+
+  * Protokoll für Routeraufstellung und Beipackzettel wird bei Zeit von Corvin erstellt
+  * Gateways werden alle bei Hetzner gemietet wegen internem Traffic
+  * LH Quedlinburg sponsort uns ein Gateway, ab Montag läuft die Hardware
+  * Thomas S. bestellt uns MABB-Broschüren
+  * Die Accounts im Wiki werden im Wiki dokumentiert
+  * neue Räumlichkeiten benötigt, in QLB sind über die Lebenshilfe Möglichkeiten
+  * 405 € Kassenstand (durch Vereinsbeiträge)
+  * Nächster Termin wird über ML besprochen
+  * nächstes Technik-Treffen wird per ML bekanntgegeben (wahrscheinlich nächsten Fr)
+  * 10.10.15 nächster geplanter Termin allgemeines Treffen
+  * Flyer wird von Corvin weiter bearbeitet
+
+
+Ballenstedt:
+
+  * Rechnung über Verein
+  * Corvin macht Termin für Installation
+  * Corvin + Maik + Danny installieren die ersten Router (3x 1043nd für 60 € über STeffen > Mac und Name an ihn)
+  * Flyer zusammen mit Stadt Ballenstedt drucken lassen
+  * Thomas S. kann uns in Ballenstedt unterstüzten
+
+
+
+Quedlinburg:
+  * Läuft.
+  * Projektplanung:
+  * https://pad.freifunk.net/p/Quedlinburg
+
+
+
+
+

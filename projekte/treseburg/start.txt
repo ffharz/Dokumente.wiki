@@ -1,0 +1,13 @@
+====== Projekt Tresebung bei Thale ======
+FF-Betreuer: Thomas Schmieder
+
+2015-11-25:\\  
+Initiatorin ist Frau **Christel Wedekind** aus Treseburg bei Thale. In ihrer [[http://www.bodehexe.de/|Pension Felseneck zur Bodehexe]] hat sie die vorhandene WLAN-Einrichtung der Firma "Hotspot" durch eine Freifunk-Einrichtung ersetzen und ergänzen lassen. Mit den drei Access-Points WR1043ND, WR801N und Ubiquiti Nanostation M2 Loco sind nun nahezu alle ihre Gebäude über drei Etagen sowie die Außenanlagen versorgt.  
+
+Demnächst soll in Treseburg eine neue Informationseinrichtung für die touristischen Gäste des Ortes errichtet werden. Auch diese soll dann per Freifunk versorgt werden.
+
+===== Nächste Schritte =====
+Für den 15.12.2015, 17:00 Uhr ist ein Gewerbestammtisch einberufen, zu dem der Freifunk Harz e. V. eingeladen ist.\\  
+Frau Wedekind hat schon die nächsten Interessenten in der Warteschlange, die sich am 15. Dez. nochmals über die Funktion von FF informieren und dann selber auch teilnehmen wollen. Weitere wesentliche Aufgabe wird die Mitgliederwerbung (Fördermitglieder) in der Gewerbevereinigung Treseburg sein.
+
+Es bestehen freundschaftliche Verbindungen zu Herrn Steppuhn in Thale. Frau Wedekind ist hier bereit, für die Thaler als Referenz zur Verfügung zu stehen.

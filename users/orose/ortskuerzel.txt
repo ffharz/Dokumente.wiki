@@ -1,0 +1,13 @@
+====== Ortskürzel ======
+
+^ Kürzel ^ Ort                    ^
+| QLB    | Quedlinburg            |
+| STA    | Sankt Andreasberg      |
+| BAL    | Ballenstedt            |
+| WR     | Wernigerode            |
+| HBS    | Halberstadt            |
+| BRL    | Braunlage              |
+| NOM    | Nordheim               |
+| BSU    | Bad Suderode           |
+| NDH    | Nordhausen             |
+| GS     | Goslar                 |

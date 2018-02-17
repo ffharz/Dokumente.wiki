@@ -1,0 +1,23 @@
+====== gw1 - tux-mania ======
+===== finanziert durch =====
+
+^Firma | tux-mania Support |
+^Straße |Pfarrstr. 7 |
+^Ort | 38855 Wernigerode |
+^Ansprechpartner | Steffen Taubenheim-Probst |
+^E-Mail | help@tux-mania.de |
+^Hotline | 03943/5099888 |
+^Fax | 03943/5099889 |
+===== Login =====
+
+^User ^PWD ^Beschreibung |
+|root | |Admin |
+|map | | map Push für meshviewer |
+|gluon | |Firmware bauen |
+===== Netzwerk =====
+===== Dienste =====
+==== batman-adv ====
+==== fastd ====
+==== openvpn ====
+==== tinc ====
+==== bird/quagga ====

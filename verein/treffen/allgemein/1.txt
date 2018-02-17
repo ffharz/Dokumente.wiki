@@ -1,0 +1,37 @@
+==== 1. FFHarz Treffen vom 28.03.2015 ====
+
+|PAD Protokoll |[[https://pad.freifunk.net/p/ffhz_treffen_01]] |
+|Sichrung      |[[https://harz.freifunk.net/wp-content/uploads/2015/06/ffhz_treffen_01.html|Sicherung]] |
+
+----
+
+Treffen vom Freifunk Harz 28.03.2015
+
+Themenvorschläge:
+
+Info material herstellen (für Gewerbe und Bürger) \\
+Kooperation mit Magdeburg besprechen \\
+Konzept zur einfachen Erklärung \\
+Hardware beschaffen > Wo und Wann? \\
+Wichtig: Wie können wir unsere Firmware erstellen und wer macht das? \\
+Der Bürgerpark Wernigerode möchte WLAN anbieten > Wer kontaktiert Frau Ameling und erzählt ihr von Freifunk? \\
+Vereinskonto einrichten \\
+
+Infos und Besprechungen:
+
+Max konnte Frau Ameling noch nicht erreichen \\
+Max arbeitet an Flyern \\
+Die Gateways sollen von FF-MD betrieben werden \\
+Wir wollen Aufkleber mit unserem Logo, Aufkleber "Hier freies WLAN" > [[https://www.dropbox.com/s/ijfmuqm3cxzzoes/FF-A4-Aushang_WLAN_V1_FFnet..pdf?dl=08]]  \\
+Corvin installiert das Dokuwiki >[[https://harz.freifunk.net/wiki]] \\
+Wir erstellen ein Übersichtsblatt über die FF-Technik > Corvin guck mal [[https://pad.freifunk.net/p/Freifunk_Infoblatt_Technik]] \\
+FF Theme auf der Webseite ändern > Corvin \\
+Ein Vereinskonto soll bei der Harzsparkasse eröffnet werden > Kurzfristig für Stickerdruck etc. \\
+
+
+Links:
+    
+Materialsammlungen anderer Communitys: [[http://wiki.freifunk.net/Freifunk-Styles#Materialsammlungen_einzelner_Communities]] \\
+Flyer, Plakate und Postkarten von Mageburg: [[https://wiki.md.freifunk.net/Pr]] \\
+[[https://forum.freifunk-rheinland.net/uploads/default/864/bdd9293fb28c06ce.jpg]] \\
+

@@ -1,0 +1,3 @@
+  - Man exportiert ein CSV bei der Harzsparkasse unter Umsätze, oder bei PayPal unter Aktivitäten.
+  - Das bearbeitet man per Hand und löscht alle pers. Daten.
+  - Dann wird dies gespeichert, per Texteditor geöffnet und via CSV Plugin Syntax (siehe: [[https://www.dokuwiki.org/plugin:csv]]) im Wiki eingefügt.

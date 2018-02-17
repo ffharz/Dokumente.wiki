@@ -1,0 +1,60 @@
+====== GPG Key ======
+  * jedes Freifunk Mitglied sollte sich einen GPG/PGP Key erstellen
+  * die **Public Keys** werden in dieser Liste hinterlegt und veröffentlicht, damit entsprechende Managmentpasswörter an die einzelnen User übermittelt werden können
+  * Anleitung: https://www.gnupg.org/gph/de/manual/
+
+===== Steffen Taubenheim-Probst =====
+  * steffen@taubenheim.biz (Hauptadresse), s.taubenheim-probst@harz.freifunk.net
+  * https://pgp.mit.edu/pks/lookup?op=get&search=0x4E65B1C5451AE8F9
+
+===== Maik Schmalle =====
+  * m.schmalle@harz.freifunk.net
+  * maikschmalle@web.de
+  * m.schmalle@cotec-europe.eu
+  * https://pgp.mit.edu/pks/lookup?op=get&search=0xD22ED3FDC0D96B6D
+
+===== Sven Schmalle =====
+  * sven@mails-doch-einfach.de
+  * https://pgp.mit.edu/pks/lookup?op=get&search=0xB988779AB7011E5E
+
+===== Corvin Schwarzer =====
+  * c.schwarzer@harz.freifunk.net
+  * corvin@harz.freifunk.net
+  * corvin@merian.norma.uberspace.de
+  * https://pgp.mit.edu/pks/lookup?op=get&search=0x236E24A99A937C6A
+
+===== Max Mischorr =====
+  * Mitglieder@harz.freifunk.net
+  * https://pgp.mit.edu/pks/lookup?op=get&search=0xD6A699CC0485950D
+
+===== Thorsten Alge =====
+  * mail@thorsten-alge.de
+  * [[https://pgp.mit.edu/pks/lookup?op=get&search=0xE0CF5A97BFC2C124]]
+
+===== Orlando Rose =====
+  * o.rose@harz.freifunk.net
+  * [[https://pgp.mit.edu/pks/lookup?op=get&search=0x13B387FF52D254F8]]
+
+===== Helmut Wenzel =====
+  * hwenzel@gmail.com
+  * [[http://pgp.mit.edu/pks/lookup?op=get&search=0xAC5E290BE5E902A2]]
+
+===== Max Mischorr =====
+  * M.Mischorr@harz.freifunk.net
+  * [[https://pgp.mit.edu/pks/lookup?op=get&search=0x37474C8BB520FE4D]]
+
+===== Adrijan Möcker ====
+  * a.moecker@harz.freifunk.net
+  * [[http://pgp.mit.edu/pks/lookup?op=get&search=0x2AD25BA33A63FF88]]
+
+===== Links =====
+==== Server ====
+  * https://pgp.mit.edu/ <- Key Server
+
+==== Software ====
+
+  * OS X https://ssd.eff.org/en/module/how-use-pgp-mac-os-x
+  * Linux https://ssd.eff.org/en/module/how-use-pgp-linux
+  * Windows https://ssd.eff.org/en/module/how-use-pgp-windows-pc
+  * iOS https://itunes.apple.com/app/ipgmail/id430780873?mt=8
+  * Android https://play.google.com/store/apps/details?id=org.sufficientlysecure.keychain

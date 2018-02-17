@@ -1,0 +1,43 @@
+=== VServer (Hetzner für start.ffharz, PAD, Googs, Wiki, LADAP) ===
+
+[[https://robot.your-server.de/login/index]] \\
+Login:	freifunkha \\
+Mailadresse: server@harz.freifunk.net (leitet auf s.taubenheim-probst@harz.freifunk.net, c.schwarzer@harz.freifunk.net, buchhaltung@harz.freifunk.net, t.warnecke@harz.freifunk.net weiter) \\
+Passwort Login Webinterface: <decrypt>U2FsdGVkX1+DjDSd8xNnFoaayEqbchj27IxYqMwQTQFkQPZCUycUhKz1cbVR4q0Y
+yOaFvroxo1egI5DEyhH8Rw==</decrypt>
+
+Weitere Daten: {{:intern:daten_v_server.jpg?nolink&100|}} \\
+Bestellnummer: B20151112-602619 \\
+Server CX10 #473906 (78.46.230.98) \\
+IPv4-Adresse:	78.46.230.98 \\
+IPv6-Adresse:	2a01:4f8:c17:1561::2 \\
+SSH-Port: 65333 \\
+Benutzername:	root \\
+Passwort:	<decrypt>U2FsdGVkX19gHqd7405JbVO7a9CjP+yh+AVAK1frT7M=</decrypt> \\
+Host-Key:	29:09:5c:b1:e9:7a:d3:f6:c8:ee:da:83:98:e1:8f:cd (RSA 2048) \\
+a9:fd:21:2a:64:51:89:3a:5d:0e:cd:f6:a2:89:5b:77 (DSA 1024) \\
+c8:7f:4e:77:60:b6:5a:ed:f7:1c:b7:0a:a8:65:aa:e4 (ECDSA 256) \\
+7f:0e:75:35:5b:fe:bd:a6:df:97:7b:fd:0f:b7:65:7b (ED25519 256) \\
+
+[[https://download.hetzner.de]] \\
+Benutzername:	hetzner \\
+Passwort:	download \\
+
+Bankkonto hinterlegt.
+
+**ffhzvm3 - Proxmox ** \\
+IPv4-Adresse:	176.9.114.244 \\
+IPv6-Adresse:	2a01:4f8:151:64f1::2 \\
+Benutzername:	root \\
+Passwort:	<decrypt>JTsJWQmBk878Eb</decrypt> \\
+Host-Key:	68:fb:98:3d:69:de:53:8e:40:63:ae:9b:a3:70:e2:08 (DSA 1024) \\
+cd:01:df:02:95:6e:8a:39:a7:10:ac:16:48:22:d2:42 (ECDSA 256) \\
+9e:12:30:30:4c:b3:4a:3a:c1:73:aa:05:23:32:48:06 (ED25519 256) \\
+a1:3c:28:d8:9b:4b:65:02:92:98:ed:67:82:d7:ab:93 (RSA 2048)\\
+
+**Storagebox 2TB **\\
+Server:        u155242.your-storagebox.de \\
+User:          u155242 \\
+Passwort:      <decrypt>JllkSzzLzjF8OD7Y</decrypt> \\
+Webdav:        nein \\
+Samba:         nein \\

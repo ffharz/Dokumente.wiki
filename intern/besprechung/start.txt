@@ -1,0 +1,14 @@
+====== Vereinsbesprechungen ======
+
+===== Wann? =====
+In jedem Monat der letzte Montag ab ca. 19:30 Uhr.
+  * nächster Termin: 30.01.2017
+===== Wo? =====
+mumble.harz.freifunk.net
+===== Protokoll? =====
+[[https://pad.harz.freifunk.net]]
+===== Themen =====
+
+==== 30.01.2017 ====
+
+  * Pad für Besprechungsmumble: [[http://pad.harz.freifunk.net/p/Verein20160130]]

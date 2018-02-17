@@ -1,0 +1,76 @@
+====== Übersicht - Netzwerk ======
+
+==== IPv4 ====
+
+^Subnet |10.7.0.0 |
+^Netmask |255.255.0.0 |
+
+^IP-Bereich ^Beschreibung |
+|10.7.0.0-10.7.0.255|interne Dienst ff-harz|
+|10.7.1.0-10.7.10.255|DHCP Range Bereich GW1|
+|10.7.11.0-10.7.20.255|DHCP Range Bereich GW2|
+|10.7.21.0-10.7.30.255|DHCP Range Bereich GW3|
+|10.7.31.0-10.7.40.255|DHCP Range Bereich GW4|
+|10.7.51.0-10.7.60.255|DHCP Range Zusatz-Bereich GW1|
+|10.7.61.0-10.7.70.255|DHCP Range Zusatz-Bereich GW2|
+|10.7.71.0-10.7.80.255|DHCP Range Zusatz-Bereich GW3|
+|10.7.51.0-10.7.60.255|DHCP Range Zusatz-Bereich GW4|
+|10.7.81.0-10.7.99.255|DHCP Range Zusatz-Bereich GW4|
+|10.7.101.0-10.7.110.255|DHCP Range Zusatz-Bereich GW4|
+|10.7.111.0-10.7.120.255|DHCP Range Zusatz-Bereich GW5|
+|10.7.100.0-10.7.100.255 | Statisch IP’s für diverse Dienste|
+
+^IP IPv4 ^Dienst |
+|[[http://knoten.ffharz |10.7.0.1]] | [[http://knoten.ffharz]] |
+|10.7.0.2 | [[gw1.ffharz]] |
+|10.7.0.3 | [[gw2.ffharz]] |
+|10.7.0.4 | [[gw3.ffharz]] |
+|10.7.0.5 | [[gw4.ffharz]] |
+|10.7.0.6 | [[gw5.ffharz]] |
+|10.7.0.10 | [[mirror1.ffharz]] |
+|10.7.0.11 |uverein.ffharz|
+|10.7.0.12 |[[http://pad.ffharz]] - nur intern |
+|10.7.0.15 |[[http://start.ffharz]] - nur intern |
+|10.7.0.50 |Orlando Testserver |
+
+^IP IPv4 ^Dienst ^Ansprechpartner|
+|10.7.100.1 | vergeben - User| Thorsten Alge |
+|10.7.100.2 | vergeben - User| Maik Schmalle |
+|10.7.100.3 | vergeben - user| Steffen Taubenheim-Probst |
+|10.7.100.4 | vergeben - user - hs-harz / soll IRC Server werden| |
+|10.7.100.5 | vergeben - user| Max Mischorr |
+|10.7.100.6 | vergeben - user| Steffen Taubenheim-Probst |
+|10.7.100.7 | vergeben - user| Hüttenmuseum Thale / Th. Warnecke |
+
+==== IPv6 ====
+
+^Prefix |fd0e:8db3:d50a::/64 | 
+
+^IP IPv6 ^Dienst |
+|[[http://knoten.ffharz |fd0e:8db3:d50a::1 ]] |[[http://knoten.ffharz]]|
+|fd0e:8db3:d50a::2 |[[gw1.ffharz]] |
+|fd0e:8db3:d50a::3 |[[gw2.ffharz]] |
+|fd0e:8db3:d50a::4 |[[gw3.ffharz]] |
+|fd0e:8db3:d50a::100 |[[mirror1.ffharz]] |
+|fd0e:8db3:d50a::101 |uverein.ffharz |
+|fd0e:8db3:d50a::102 |[[pad.ffharz]] |
+|fd0e:8db3:d50a::150 |[[start.ffharz]]/[[dash.ffharz]] |
+|fd0e:8db3:d50a::200 |mirror2.ffharz |
+|fd0e:8db3:d50a::300 |mirror3.ffharz |
+|fd0e:8db3:d50a::400 |mirror4.ffharz |
+
+^IP IPv6 ^Dienst |
+|fd0e:8db3:d50a::1:1 | vergeben - User |
+|fd0e:8db3:d50a::1:2 | vergeben - User |
+|fd0e:8db3:d50a::1:3 | vergeben - User |
+|fd0e:8db3:d50a::1:4 | vergeben - User |
+
+^IP-Bereich für diverse Dienste |ab fd0e:8db3:d50a::1:1/64 |
+
+===== DNS =====
+^ Adresse ^
+| fd0e:8db3:d50a::2|
+| fd0e:8db3:d50a::100|
+| 10.7.0.2|
+| 10.7.0.3|
+| 10.7.0.10|

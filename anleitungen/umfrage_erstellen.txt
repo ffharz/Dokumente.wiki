@@ -1,0 +1,39 @@
+==== Umfrage im Wiki erstellen ====
+
+<code>
+<doodle
+  title="What do you like best?"
+  auth="none|ip|user"
+  adminUsers="user1|user2"
+  adminGroups="group1|group2"
+  voteType="single|multi"
+  closed="true|false" 
+>
+   * Option 1 
+   * Option 2 **some wikimarkup** \\ is __allowed__!
+   * Option 3
+</doodle>
+</code>
+
+== title ==
+Überschrift der Umfrage
+
+== auth ==
+Was als Benutzername angezeigt werden soll der abstimmt 
+none = kein Name
+IP = die IP vom Benutzer 
+user = der Benutzername laut LDAP 
+
+== adminuser ==
+
+== adminGroups ==
+In dem Wiki gibt es nur eine Admingruppe mit Namen "wikiadmin"
+
+== voteType ==
+single = Benutzer dürfen nur eine Stimme abgeben 
+multi = Benutzer dürfen mehrere Stimmen abgeben
+
+== closed == 
+true = Umfrage geschlossen
+false = Umfrage offen
+

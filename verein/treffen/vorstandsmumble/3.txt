@@ -1,0 +1,89 @@
+==== 3. Vorstandsmumble vom 21.02.2016 ====
+
+|PAD |[[https://pad.freifunk.net/p/ffhz_vorstand_03]] | 
+|Sicherung |[[https://harz.freifunk.net/wp-content/uploads/2016/02/ffhz_vorstand_03.html]] |
+
+----
+Vorstandsmumble vom 21.2.16 um 15 Uhr 
+
+
+Überblick:
+  *  Mitgliederzahl: 27
+  *  Kontostand:  1.709,27 EUR
+
+
+
+Anwesend: Maik, Steffen TP, Corvin, Max
+
+
+Themenvorschläge:
+
+Mitglieder werben
+  * <del>Umfrage: Was findest du so toll am Verein, das in Werbung einbeziehen (Fähigkeiten erweitern, sozialer Kontakt, sinnvolle Tätigkeit...)</del>
+  * <del>generell mal eine Zufriedenheitsumfrage unter allen Teilnehmern?</del>
+  * Zeitspendenkampange auf Betterplace (Ergebnisse der Umfrage^^ und mögliche Tätigkeitsfelder (To-Do Liste im Wiki) ) > wie machen das andere FF Gruppen?
+    * ^^Team dafür zusammenstellen
+  * <del>Mentoren? Wiki Seite für Neulinge!</del> 
+  * <del>Urkunden/Zertifikate ausstellen?</del>
+  * <del>Adwords Werbung (gibts via Stifter Helfen Gratis)</del>
+  * Werbung über Facebook schalten? <- vorerst obsolete, weil nicht passende Zielgruppe
+  * <del>gezielt mit Flyer persönlich Ansprechen</del>
+  * <del>zentraler Ansprechpartner marketing > auf der Webseite generell mehr Ansprechpartner nennen?</del>
+  * <del>Besichtigung in Ballenstedt am WE im Technik (Doodle für Termin in Ballenstedt) > April</del>
+  * <del>Wie funktioniert was? - Doku mitnehmen</del>
+  * <del>Schulung Technik - VPN Zugang für Fördermitglieder mit Kooperationsvertrag (?)</del>
+  * <del>DNS - aktueller Stand (intern/extern) <- weiteres vorgehen der Technik</del>
+  * <del>Sangerhausen - Präsentation -> weiteres vorgehen / weiterer Kontakt?</del>
+  * <del>Adressdatenbank für Ansprechpartner aus verschieden Bereich (?) - Organisation Funraising?</del>
+  * <del>Treffen: Marketingbereich - Online/Vorort(?)</del>
+  * <del>Mail aus Blankenburg beantwortet: [technik] Freifunk Harz Anfrage ?</del>
+  * <del>j*.b*@blankenburg.de <- Mail von Frau Boehme</del> 
+  * <del>DITFURT Anfrage (Mitglieder Mail) > Max erledigt es</del>
+  * <del>Sind wir eigentlich als Geldauflagenempfänger eingetragen?</del> > ja
+
+Themen besprochen:
+  * [[https://github.com/php/php-src/commit/a0724d30817600540946b41e40f4cfc2a0c30f80|PHP nimmt einen Fix für einen Typo in ihrem Zufallszahlengenerator zurück]]
+
+Festlegungen:
+  * Max macht Organigramm!
+  * Max macht Rundmail "Mitgliedsbeitrag jetzt zahlen"
+  * Mail aus Blankenburg beantwortet: [technik] Freifunk Harz  Anfrage?
+  * j*.b*@blankenburg.de <- Mail von Frau Boehme -> macht der Steffen (heute den 21.02.2016)
+  * Ansprechpartner:
+  * Ortsanssige Unternehmen mit aufführen als DB - zur Kontaktaufnahme für Freifunk Konten Interessenten
+  * Ansprechpartner für delegation und Antworten ( jemand verweist auf Ortsanssäsige Unternehmen)
+  * direkte Unternehmen kontaktieren und absprechen (vielleicht Regionen bilden?)
+  * doodle Termin für Besichtung
+  * in Ballenstedt in April - Liste der Personen (hhesse?)
+
+Marketing: 
+  * Gruppe bilden zum Thema Mitglieder werben und ansprechen
+  * Mitgliederbefragung - Was gefällt dir am Verein? (Fragebogen ausarbeiten und regelmäßig rumschicken)
+  * Urkunden und Zertifikate - Erfahrungssammelung (quasi eine Bewertung der Tätigkeit) erstellen
+  * Flyer für Mitgliederwerbung - zum gezielten ansprechnen von neuen Partner erstellen
+  * Adwords via stifter-helfen.de freischalten
+  * Funraising via Betterplace erstellen
+  * Datenbank mit Personen/Spendern/Aktiven (Hashtags)
+  * Werbung bei Richtern (wir wollen Spenden - Geldauflagenempfänger)
+  * zentraler Ansprechpartner marketing > auf der Webseite generell mehr Ansprechpartner nennen
+  * neue Werbefilm für FF-Harz (?) - vielleicht auch selber machen(?) - Technik ist vorhanden für bearbeiten
+  * Neue Aufkleber kurzfristig designen und drucken lassen
+  * DNS extern auf Schweden Server  - Wiki: 1-2 Wochen, Orlando und Steffen kümmern sich
+  * werden in Absprache auf exitnodes betrieben neben dem internen
+  * Schulung für Freifunk Dienste
+  * Anfrage: Was geht nicht? Wo bestehen Probleme?
+  * Schulungstermin definieren ...
+  * Schulung per Teamviewer Präsentation / wie funktioniert das VPN einwählen
+  * Doodle Marketing Treffen vor Ort (Vorschlag - Blankeburg)
+  * Mentoren / Ansprechpartner für neue Mitglieder - es geht darum Leute an Freifunk teilzuhaben
+
+Thale:
+  * Möbermüller - ist dabei - wartet auf Start
+  * Pressewerbung MDR - wird besprochen
+  * Rosstrappe macht installation im Bauspiel Haus - wartet auf Leitung von Telekom
+  * Rücksprache mit Thomas Warnecke wegen Bürgermeister - Thale
+  * Performanceproblem mit Exitnodes besprochen - aktuell wohl auf openvpn ab bestimmter Verbindungsmenge zurückzuführen
+  * Testoption -> umstellen auf fastd (?) - Konzopt(?)
+
+Nächste Termine:
+  * Siehe auch: [[https://pad.freifunk.net/p/ffhz_technik_treffen_11022016|Link]]

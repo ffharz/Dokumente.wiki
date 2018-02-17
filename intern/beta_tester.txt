@@ -1,0 +1,18 @@
+====== Spezielle Stationen - Beta-Tester ======
+
+Das Ausrollen neuer Firmware kann trotz sorgfältiger Vorbereitung bisweilen Probleme bereiten. Daher werden hier die Daten einiger spezieller Stationen gesammelt. Sie sollten dauerhaft am Netz sein und für den Betreiber leicht erreichbar für ein ggf. notweniges händisches Reflashen.
+Diese Stationen erhalten dann bei Erscheinen neuer Firmware zuerst als "Beta-Tester" die Freigabe für ihren Autoupdater. Die Freigabe wird auf den HTTP-Servern per IPv6 vorgenommen. Ein Download der neuen Firmware ist in dieser Testphase daher ausschließlich über das FF-Netz möglich. Für alle anderen Stationen bleibt die neue Firmware dann zunächst unerreichbar!
+
+Die Betreiber der Stationen sind nach erfolgter Update-Mitteilung per eMail (an die in der Liste angegebene eMail) dann gehalten, innerhalb 24 Stunden eine Nachricht an [[technik@harz.freifunk.net?subject=Firmware%20Release%20-%20Beta%20Response|technik@harz.freifunk.net]] mit einer Freigabe oder Fehlanzeige unter Angabe der beobachteten Fehler zu senden.
+
+Erst **nach** der Auswertung der erfolgten Rückmeldungen werden die Repositories des Autoupdaters (Mirror 1..n) dann für alle Stationen der Community freigegeben. Wurden Fehler gemeldet, beginnt das Spiel von vorne...
+
+    Bitte nur Stationen eintragen, die dauerhaft am Netz bleiben, also keine Kurzzeit-Test-Stationen!
+
+
+^ Betreiber eMail ^ Stations-Name ^ Stations-Typ ^ akt. Release ^IPv6 ^ VPN connected (yes) oder IPv6 des Uplink-Knotens ^
+| [[freifunk@bitworks.de?subject=Betatest%20FF-FW|Thomas Schmieder]] | STA_bitworks.de_02 | TL-WR841N-v9 | exp201511131830 | fd0e:8db3:d50a:0:32b5:c2ff:feee:6e86 | fd0e:8db3:d50a:0:c66e:1fff:fea1:195e | 
+| [[freifunk@bitworks.de?subject=Betatest%20FF-FW|Thomas Schmieder]] | STA_www.bitworks.de_0 | TL-WR1043ND-v2 | exp201511131830 | fd0e:8db3:d50a:0:c66e:1fff:fea1:195e | yes |
+| [[hwenzel@gmail.com?subject=Betatest%20FF-FW|Helmut Wenzel]] | QLB_Gralnetz_Node_1 | TL-WR841N-v9 | exp201511131830 | fd0e:8db3:d50a:0:32b5:c2ff:fe22:b76e | yes |
+|          ?       |                         |                |                 |                                      |     |
+

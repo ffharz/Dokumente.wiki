@@ -1,0 +1,17 @@
+===== Router von Freifunk verwaltet =====
+
+<nspages -h1 -subns -nopages -textNS="nach Ort" -exclude:start>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

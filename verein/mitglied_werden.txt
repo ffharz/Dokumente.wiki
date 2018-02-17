@@ -1,0 +1,24 @@
+====== Mithelfen ======
+
+> **[[https://harz.freifunk.net/mitmachen/]]**
+
+==== Was macht ihr genau? ====
+
+Freifunk ist ein Projekt von Freiwilligen. Wir bauen in ganz Deutschland unabhängige, dezentrale Kommunikationsnetze auf. Freifunker wollen die Technologie verstehen und lernen dabei unentwegt neues über digitale Datennetze. Vieles macht die Technologie ganz von allein und man muss gar nicht groß eingreifen. Viele andere Dinge brauchen aber Pflege und Betreuung.
+
+ ==== Warum braucht ihr Hilfe?====
+
+Mit einem wachsenden Netz wachsen auch die anfallenden Aufgaben und weil alles ehrenamtlich in der Freizeit abläuft, würden wir diese Aufgaben gern über viele Schultern verteilen. Um viele Dinge kümmern sich im Harz bisher leider nur sehr wenige Leute, dabei sind die Möglichkeiten sich einzubringen spannend und sehr vielfältig. Für jeden einzelnen Bereich würden wir uns über mehr Mithilfe aus der Community freuen.
+
+Dabei muss natürlich nicht jeder alles können oder gar machen, das ist ganz klar. Vielleicht hat die eine oder der andere aber Lust sich für Freifunk zu engagieren und wusste bisher gar nicht, was alles möglich ist? Wir haben daher mal eine Liste gemacht, mit allem, was uns so einfiel: [[verein:aufgabenliste_allgemein|Liste mit spannenden Tätigkeiten]].
+Es sind sehr viele Möglichkeiten und für jeden ist etwas dabei.
+
+[[https://start.ffharz/wiki/lib/exe/fetch.php?media=verein:auswertung_der_zufriedenheitsumfrage_2016.pdf|{{ :verein:screenshot_was_gefaellt_am_meisten..png?nolink&700 |}}]]
+
+===== Jetzt mitmachen! =====
+
+  - Wenn du Interesse hast, schreib uns eine E-Mail an [[harz@freifunk.net]].
+  - Möchtest du Vereinsmitglied werden, findest du [[verein:vereinsmitglied_werden|hier]] das Formular.
+  - Empfehlenswert ist außerdem, alle [[kommunikation:mailingliste|Maillinglisten zu abonnieren]].
+
+Wir freuen uns über jede und jeden, die mitmachen will. :-)

@@ -1,0 +1,15 @@
+====== Sendeleistung einstellen ======
+
+Es gibt 2 Möglichkeiten:
+
+1. Entweder du resettest die Geräte und kannst sie über LUCI (Config-Mode des Routers) im Punkt "WLAN" verändern. Normalerweise steht dort "Standard". Hier kannst du im Drop Down die db Werte ändern.
+
+2. Du gehst per SSH auf die Geräte und kannst hier mit
+
+''uci set wireless.radio0.txpower=x \\
+uci commit \\
+wifi''\\
+
+die db Werte ändern.
+
+Für Fragen stehen wir gern zur Verfügung.

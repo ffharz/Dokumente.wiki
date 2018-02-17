@@ -1,0 +1,74 @@
+====== Anleitung um beim Mumble-Treffen teilzunehmen ======
+
+
+**Was ist Mumble?**
+
+Mumble ist, ähnlich wie TeamSpeak, eine Software zum “Telefonieren”. VoIP über das Internet. Die Software ist Open-Source und damit kostenfrei.\\
+
+** Webclient für mumble **\\
+
+[[https://webmumble.harz.freifunk.net.]]\\
+Somit muss kein Applikation für das Mumble mehr installiert werden.
+Bei restriktiven Firewalls muss Port 64737 TCP/HTTP offen sein.
+
+**Wo kann ich Mumble herunterladen?**
+
+| Windows, Linux,iOS und OS X             | Android-Geräte                                                              | iOS                                                       |
+| offizielles Programm „Mumble“           | Plumble - Mumble VOIP                                                       | Mumblefy                                                  |
+| https://wiki.mumble.info/wiki/Main_Page | https://play.google.com/store/apps/details?id=com.morlunk.mumbleclient.free | https://itunes.apple.com/dk/app/mumblefy/id858752232?mt=8 |
+
+**Muss ich nach der Installation noch etwas einstellen (Windows-PC)?**
+
+Ja! Starte Mumble, es sollte der „Audio-Assistent“ automatisch erscheinen. Wenn nicht, klicke auf „Konfiguration“ und auf „Audio-Assistent“. Folge nun der Beschreibung.
+
+Wenn Ihr Rückkopplungen habt, versucht es über Windows Soundeinstellungen: Die Mikrofon-Eigenschaften einfach mittels Regler verändern.
+
+Unter Umständen solltet Ihr die Option Mikrofon „Boost“ ausschalten.
+
+{{:anleitungen:bildschirmfoto_von_2017-05-26_13-39-56_.png?nolink&400|}}
+
+**Einrichten einer Push-To-Talk-Taste**
+
+Klicke auf „Konfiguration“ und „Einstellungen“, wählt bei Übertragen „Push-To-Talk“ aus.
+
+{{:anleitungen:foto_einstellungen_push_to_talk.png?nolink&400|}}
+
+Klicke auf „Tastenkürzel“ und „Hinzufügen“.
+
+Klicke nun auf die Schrift „Nicht zugewiesen“ und wähle Push-To-Talk aus.
+
+{{:anleitungen:push_to_talk.png?nolink&400|}}
+
+Klicke dann unter dem Register auf die freie Fläche.
+
+{{:anleitungen:festlegen_push_to_talk.png?nolink&400|}}
+
+Drück nun eine Taste deiner Wahl z. B. die Leertaste, die Rollen-Taste oder die Einfg-Taste.
+
+Klicke zum Abschluss auf „Anwenden“ und „OK“.
+
+Fertig.
+
+Wenn du deine gewählte Taste drückst kannst du sprechen!
+
+**Wie finde ich den Freifunk-Talk-Raum?**
+
+Klicke auf „Server hinzufügen“ und gib folgende Daten ein:
+
+{{:anleitungen:daten_freifunk_mumble_server.png?nolink&300|}}
+
+Bezeichnung: Freifunk \\
+Adresse: mumble.harz.freifunk.net \\
+Port: 64738 \\
+Benutzername: Dein Name \\
+
+Gib nun einen Benutzernamen ein und bestätige mit „OK“.
+
+----
+
+Bei Fragen [[http://harz.freifunk.net/kontakt|schreib uns einfach eine Nachricht]].
+
+Anleitung als Präsentation herunterladen:
+
+  * {{ :anleitungen:freifunk_mumble_anleitung.pdf |PDF}}
+  * {{ :anleitungen:freifunk_mumble_anleitung.odp |odp}}

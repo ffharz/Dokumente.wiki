@@ -1,0 +1,11 @@
+===== Solar USV Projekt  ======
+
+=== Geräte: ===
+  * 12/24 Volt Laderegler mit 5V USB Buchse
+  * Solarpannel 24V / 10W - 20W
+  * Solaracku 12V /10Ah
+  * Gli.net 150 Als Router 
+
+Kosten insgesamt ca. 150€
+
+=== Zusammenbau: ===

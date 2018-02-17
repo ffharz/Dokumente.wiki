@@ -1,0 +1,34 @@
+==== Treffen ====
+
+Einmal im Monat, am letzten Montag, treffen wir uns über den Sprachkonferenzdienst Mumble. Bei dem sog. Freifunkmumble tauschen wir uns über die laufenden Projekte aus und beantworten Fragen.
+
+Bei Fragen wende dich an unsere [[http://lists.freifunk.net/mailman/listinfo/harz-freifunk.net |Maillingliste]], an [[https://twitter.com/Freifunk_Harz|Twitter]] oder schreibe uns auf [[https://www.facebook.com/Freifunk.harz|Facebook]].
+
+Du bist herzlich eingeladen, auch wenn du von Freifunk (noch) keine Ahnung hast!
+
+**Server** mumble.harz.freifunk.net\\
+**Protokoll** [[https://pad.harz.freifunk.net]]
+
+~~NOCACHE~~
+
+----
+
+==== Archiv ====
+
+=== Allgemeine Treffen (Freifunkmumble) ===
+<catlist verein:treffen:allgemein -noHead -sortAscending -columns:3>
+
+=== Vorstandsmumble ===
+<catlist verein:treffen:vorstandsmumble -noHead -sortAscending -columns:3>
+
+Vorstandsmumbles finden derzeit unregelmäßig (nur bei Bedarf) statt. Oft werden Vorstandsthemen im allgemeinen Freifunkmumble besprochen. Wenn du den Vorstand direkt etwas fragen möchtest, schreibe einfach an [[mailto:vorstand@harz.freifunk.net|vorstand@harz.freifunk.net]].
+
+=== Technik Treffen ===
+<catlist verein:treffen:technik -noHead -sortAscending -columns:3>
+
+Technik-Treffen finden nur dann statt, wenn wir Zeit haben. Die Termine werden rechtzeitig bekannt gegeben.
+
+=== Marketing Treffen ===
+<catlist verein:treffen:marketing -noHead -sortAscending -columns:3>
+
+Marketing-Themen werden derzeit beim Vereinsmumble (siehe oben) und auf unserer [[kommunikation:marketing|Marketing-Maillingliste]] besprochen.

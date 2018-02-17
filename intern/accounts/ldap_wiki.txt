@@ -1,0 +1,20 @@
+==== OpenLDAP (FFHarz Wiki Einstellungen) ====
+
+|plugin»authldap»serverdanger |Adresse zum LDAP-Server. Entweder als Hostname (localhost) oder als FQDN (ldap://server.tld:389). |127.0.0.1 |
+|plugin»authldap»portdanger |Port des LDAP-Servers, falls kein Port angegeben wurde. |389 |
+|plugin»authldap»usertreedanger |Zweig, in dem die die Benutzeraccounts gespeichert sind. Zum Beispiel: ou=People, dc=server, dc=tld. |ou=users;ou=harz,dc=freifunk,dc=net |
+|plugin»authldap»grouptreedanger |Zweig, in dem die Benutzergruppen gespeichert sind. Zum Beispiel: ou=Group, dc=server, dc=tld. |ou=services,ou=harz,dc=freifunk,dc=net |
+|plugin»authldap»userfilterdanger |LDAP-Filter, um die Benutzeraccounts zu suchen. Zum Beispiel: (&(uid=%{user})(objectClass=posixAccount)). | ((&(objectClass=posixAccount)(uid=%{user})) |
+|plugin»authldap»groupfilterdanger |LDAP-Filter, um die Benutzergruppen zu suchen. Zum Beispiel: (&(objectClass=posixGroup)((gidNumber=%{gid})(memberUID=%{user}))). | (member=%{dn}) |
+|plugin»authldap»versiondanger |Zu verwendende Protokollversion von LDAP. |3 |
+|plugin»authldap»starttlsdanger |Verbindung über TLS aufbauen? |nein |
+|plugin»authldap»referralsdanger |Weiterverfolgen von LDAP-Referrals (Verweise)? |Standard verwenden |
+|plugin»authldap»derefdanger |Wie sollen Aliase aufgelöst werden? |LDAP_DEREF_NEVER |
+|plugin»authldap»binddndanger |DN eines optionalen Benutzers, wenn der anonyme Zugriff nicht ausreichend ist. Zum Beispiel: cn=admin, dc=my, dc=home. |cn=admin,dc=freifunk,dc=net |
+|plugin»authldap»bindpwdanger |Passwort des angegebenen Benutzers. |<decrypt>U2FsdGVkX1/WlyJgTWUJyHoESfguXefd+gfZOtb6WNg=</decrypt>|
+|plugin»authldap»userscopedanger |Die Suchweite nach Benutzeraccounts. |sub |
+|plugin»authldap»groupscopedanger |Die Suchweite nach Benutzergruppen. |sub |
+|plugin»authldap»userkeydanger |Attribut, das den Benutzernamen enthält; muss konsistent zum userfilter sein. |uid |
+|plugin»authldap»groupkeydanger |Gruppieren der Benutzeraccounts anhand eines beliebigen Benutzerattributes z. B. Telefonnummer oder Abteilung, anstelle der Standard-Gruppen). |cn |
+|plugin»authldap»debugsecurity |Debug-Informationen beim Auftreten von Fehlern anzeigen? |nein |
+|plugin»authldap»modPass |Darf über Dokuwiki das LDAP-Passwort geändert werden? |nein |

@@ -1,0 +1,85 @@
+====== Projekt Annerschbarrich ======
+
+===== Ansprechpartner =====
+
+Falls Sie interesse haben, können Sie sich an folgende Ansprechpartner in Andreasberg oder [[mailto:technik@harz.freifunk.net|technik@harz.freifunk.net]] wenden:
+
+| [[mailto:freifunk@thorsten-alge.de|Thorsten Alge]] | Beratung, Installation und Konfiguration |
+| [[mailto:harzfuchs@web.de|Peter Spei]] | Beratung |
+| [[mailto:freifunk@bitworks.de?subject=FF-Wiki-Kontakt|Thomas Schmieder]] | Beratung, Installation und Konfiguration |
+
+===== Zugangsknoten =====
+Die im folgenden aufgeführten Zugangsknoten sind bisher geplant. Einige davon sind bereits installiert und freigeschaltet. Weitere Interessenten melden sich bitte per [[mailto:technik@harz.freifunk.net?subject=Wie kann ich in  Annerschbarrich mitmachen?|Mail an Technik]]. Angaben zum Uplinkg im Format **Uplink/Downlink/Uplink geteitl/Downlink geteilt** (jeweils in MBit).
+
+
+^ Betreiber ^ Node ^ Beschreibung ^ Bild ^
+|[[http://bitworks.de/|http://bitworks.de/]]\\ Thomas Schmieder|  2\\ 25/5/6/2|Freifunker: Thomas Schmieder\\ Status: aktiv\\ Mühlenstraße: 2 x Außenantennen, Reichweite bergab bis hinter Place de Touques und bergauf bis zum Appartmenthaus der Dachdeckerschule\\ Brauhausstraße: 1 x Innenantenne, Reichweite bis zu den Knoten **FeWo-Alge** und **fnordport**|{{ https://bitworks.de/freifunk/bilder/aussenantenne.01.jpg?300 | }}|
+|Berghotel Sankt Andreasberg |  –| Ansprechpartner: Thomas Schmieder\\ Hoteldirektorin: Kerstin Menz\\ Status: Kandidat |{{ https://bitworks.de/freifunk/bilder/berghotel-sta.01.jpg?300 |}}|
+|[[http://physiotherapie-debus.de/|Physiotherapie Debus]]|  1\\ –/–/–/–|Freifunker: Th. A.\\ Status: inaktiv|{{ https://d1cuyjsrcm0gby.cloudfront.net/Y9PGxzMqrpqmbzprE3AV0A/thumb-2048.jpg?300 |}}|
+|[[http://www.Harzfuchs.de/stadtbilder|Harzfuchs.de]]\\ Peter Spei|  2\\ –/–/–/–|Freifunker: Th. A., Peter Spei\\ Status: aktiv\\ Sichverbindung zur **FeWo-Alge**. Verbindung mit //TL-ANT2409B// oder //Ubiquiti NanoStation M2// möglich.|{{ https://d1cuyjsrcm0gby.cloudfront.net/rCLo3SyHv-RnxeNQoCQdHw/thumb-2048.jpg?300 | }}|
+|Herrenstr. 1 |  –| Freifunker: Th. A.\\ Status: Kandidat\\ Gute Lage für einen Uplink. Kontaktaufnahme am Wochenende. |{{ https://d1cuyjsrcm0gby.cloudfront.net/NXjplFarggniQFvBMjQXvw/thumb-2048.jpg?300 |}}|
+|[[http://www.sonnenberg-international.de/|Internationales Haus Sonnenberg]]\\ Hr. Weiher|  –|Freifunker: Jeder der mal gerade Lust hat\\ Im IHS ist nur eine sehr schlechte Internetverbindng verfügbar die kaum reicht den eigenen Bedarf zu decken. Utz Schmidtko wird die Verantwortlichen in der Sternwarte bei der nächsten Gelegenheit auf das Thema ansprechen und ein Treffen mit Vertretern des IHS, Utz Schmidtko und Th. A. in der Sternwarte vorschlagen. Ggf. ist Internet via Satellit eine Option da an dem Standort kein brauchbares DSL verfügbar ist.| |
+|Kirchplatz 10|  1|Freifunker: Th. A.\\ Status: aktiv\\ Außenantenne Richtung Kirche|{{ https://d1cuyjsrcm0gby.cloudfront.net/uq1qClQeq5v3Y-EgOrAwyw/thumb-2048.jpg?300 |}}|
+|[[http://www.zurkleinenkapelle.de/|Kleine Kapelle]]|  3\\ 50/–/–/–\\ 50/–/–/–|Freifunker: Th. A.\\ Status: 2 aktiv, 1 inaktiv\\ Node0 (TL-WR1043ND) an der Theke mit direktem Uplink, Node1 (TL-WR1043ND + zwei TL-ANT2409B, 103° u. 252°) mit Uplink über Node0 im Turm, anbringung geplant, Node2 (TL-WR1043ND + TL-ANT2409B) ein Stück die Straße runter mit Uplink u. Antenne (72°)\\ Sichtverbindung zur **FeWo-Alge** und **Martinikirche**.|{{ https://d1cuyjsrcm0gby.cloudfront.net/_AbOIB1rM6vW-YZkB7WT6Q/thumb-2048.jpg?300 |}}|
+|[[http://www.maartens.de/|Maartens]]\\ Eigentümer und Geschäftsführer: Maarten van Randeraat\\ Betriebsleiter Jens Neu­mann|  –\\ 16/1/–/–|Freifunker: Peter Spei\\ Status: Kandidat\\ 20160215: Das Restaurant schließt auf unbestimmte Zeit.|{{ https://d1cuyjsrcm0gby.cloudfront.net/ok4E8Abc8LMdKvybStZjyA/thumb-2048.jpg?300 |}}|
+|Martinikirche| 2xNanoStation Loco M2|Freifunker: Th. A.|{{ https://upload.wikimedia.org/wikipedia/commons/f/f0/AndreasbergMartiniKircheNordwest.jpg?300 | }}\\ {{ :users:talge:sta_martinikirche.jpg?300 |Westseite }}\\ {{ :users:talge:sta_martinikirche1.jpg?300 |Ostseite }} |
+|[[http://www.kanarienvogel-museum.de/grube/de/frames/text.html|Bergwerksmuseum Grube Samson]]|  1|Freifunker: E.T.\\ Status: online|{{ https://upload.wikimedia.org/wikipedia/de/b/be/LetzteSchicht.jpg?300 |}}|
+|[[http://www.matthias-baude.com/|Matthiasbaude]]\\ Maarten van Randeraat|  –|Freifunker: Thomas Schmieder| |
+|[[http://www.ferienwohnung-alge.de/|Ferienwohnung Alge]] |  2\\ 12/2/–/–|Freifunker: Th. A.\\ Status: aktiv\\ Sichtverbindung zu Harzfuchs, Kleine Kapelle, Martinikirche, bitworks(2).|{{ https://d1cuyjsrcm0gby.cloudfront.net/5WBtrNxDBhJKJVeq9wGN6A/thumb-2048.jpg?300 |Kleine Kapelle, Martinikirche }}|
+|[[http://www.andreasberger-schützen.de|Schützenhaus]]|  1|Freifunker: Th. A.\\ Status: aktiv\\ Erweiterung über das Gebäude des TSC wäre zielführend um den Caravanstellplatz abzudecken.|{{ https://d1cuyjsrcm0gby.cloudfront.net/qezskV30nXaoFjb4DdnB8A/thumb-2048.jpg?300 |}}|
+|Totenberg\\ Katharina-Neufang-Straße 7|  1|Freifunker: Th. A.\\ Status: aktiv|{{ https://d1cuyjsrcm0gby.cloudfront.net/ij3yb674BsQ34sjBFG2EqA/thumb-2048.jpg?300 |}}|
+|[[http://www.speiserestaurant-fischer.de/|Speiserestaurant Fischer]] |  2\\ –/–/–/–|Betreiber: Nico Gehricke\\ Freifunker: Th. A.\\ Status: aktiv |{{ https://d1cuyjsrcm0gby.cloudfront.net/Dv_hTCRbu3tV7Lj6NTRo_g/thumb-2048.jpg?300| }}|
+|GLC / Kurhaus|  –|Freifunker: Th. A.\\ Warte auf Termin|{{ https://d1cuyjsrcm0gby.cloudfront.net/0HcjkHz9rgN1WDg6MQQyOg/thumb-2048.jpg?300 |}}|
+|[[http://prinzenhof.info/|Prinzenhof]]|  –|Freifunker: Peter Spei\\ Status: aktiv|{{ https://d1cuyjsrcm0gby.cloudfront.net/Sfa1zZ9m0bZjoAPN7x2b6w/thumb-2048.jpg?300 |}}|
+|Apotheke|  –|Freifunker: Peter Spei|{{ https://d1cuyjsrcm0gby.cloudfront.net/xwVux4Kq6Hd-S207o6HtAQ/thumb-2048.jpg?300 |}}|
+|Hoher Weg 6 u. X|  –|Freifunker: Peter Spei| |
+|Dachdeckerschule|  –|Freifunker: Th. A.|{{ https://d1cuyjsrcm0gby.cloudfront.net/s2e_WYeyRwKssfLfC0E2_g/thumb-2048.jpg?300 |}}|
+|St.-Andreas-Kirche|  –|Freifunker: Peter Spei| |
+|Willicke|  –|Freifunker: Peter Spei\\ Status: Wunschkandidat| |
+|[[http://www.lambertz-harz.de/|Fleischerei Lambertz]]|  –|Freifunker: Peter Spei, Th. A.|{{ https://d1cuyjsrcm0gby.cloudfront.net/u4vCpe9-_tb-R8DuBAtY-Q/thumb-2048.jpg?300 |}}|
+|Katharina-Neufang-Str. 42d|  –|Freifunker: Peter Spei\\ Th. A.\\ Status: aktiv \\ \\ Nutzer hat um einen Router gebeten. Peter wird sich um die Auslieferung kümmern.| |
+|BreiteStr4|  1\\ –/–/–/–|Freifunker: Th. A.\\ Status: aktiv| {{ https://d1cuyjsrcm0gby.cloudfront.net/C55comxEpmejxU9HECU6gA/thumb-2048.jpg?300 |}} |
+|Altes Forsthaus Fischbar\\ Hans Bahn|  –\\ –/–/–/–|Freifunker: Peter Spei| |
+|Kirchplatz 7|  –|Freifunker: Th. A.\\ Status: interessiert, warte auf Antwort| |
+|Bergmannstrost 2c|  –|Freifunker: Th. A.\\ Status: interessiert wenn Mesh verfügbar| |
+|Bergmannstrost 2d|  –|Freifunker: Th. A.\\ Status: interessiert, ggf. UPlink über Hausgemeinschaft. Warten auf Rückmeldung| |
+|Don Giovanni\\ Schützenstraße 35|  –|Freifunker: Thomas Schmieder\\ Status: vorbereitet| {{ https://d1cuyjsrcm0gby.cloudfront.net/P9Qb-VkgcYEqFSp4Z5-ycA/thumb-2048.jpg?300 |}} |
+|Katharina-Neufang-Str. 4b|  –|Freifunker: Peter Spei\\ Status: aktiv| |
+|Katharina-Neufang-Str. 1a|  –|Freifunker: Peter Spei\\ Status: aktiv| {{ https://d1cuyjsrcm0gby.cloudfront.net/6Lb7Md1EyDDMzudlRY6l-A/thumb-2048.jpg?300 |}} |
+|[[http://www.holzwerk-raschke.de/|Holzwerke Raschke GbR]]|  1xWR1043ND|Freifunker: Thorsten Alge\\ Status: aktiv\\ \\ Sichtverbindung zur [[geo:51.71115,10.49847|Dachdeckerschule]] und [[geo:51.70832,10.51080|Schwalbenherd 18/19]]. Betreiber wäre Bereit NanoStations aufzustellen wenn die Gegenstellen ebenfalls welche aufstellen.| {{ https://d1cuyjsrcm0gby.cloudfront.net/Kzd-rQd7E30oAosN6XSvBg/thumb-2048.jpg?300 |}} |
+|::: |  1xWR841N|Anbindung Wäschegrund vorbereitet.| {{ https://d1cuyjsrcm0gby.cloudfront.net/pQn3QGjyZjKI9WuGnYSk5A/thumb-2048.jpg?300 |}}|
+|::: |  –|Anbindung der [[geo:51.70021,10.50291|Ferienwohnung]] und der geplanten [[geo:51.70079,10.50260|Paint-Ball-Anlage]] vorgesehen.| |
+
+===== Treffen =====
+
+==== Sternwarte, 8. August 2015 ====
+
+Der gemeinnützige Verein Freifunk Harz gem. e. V. hat informiert, was Freifunk ist und welche technischen und touristischen Möglichkeiten Freifunk bietet. Ca. 25 Interessenten haben aufmerksam gelauscht.
+
+==== Kleine Kapelle, 26.09.2015 ====
+
+Zehn Teilnehmer sind zum Treffen gekommen. Davon mehrere aktive Unterstützer. Ein Interessent wird das Thema auf der Teilhaberversammlung seine Ferienhausanlage vorstellen. Zwei andere Ferienwohnungsbesitzer suchen die Zusammenarbeit mit umliegenden FeWo-Besitzern. Bergstadtverein möchte kooperieren, ein persönliches Treffen mit dem BV-Vorstand und Th. A. wurde zur Ausarbeitung weiterer Möglichkeiten vereinbart. Harzfuchs hat aufgerüstet und deckt nun den ganzen Hang Richtung Südsüdwest ab.
+
+===== Erfahrungen =====
+====2015-10-25 (Thomas Schmieder)====  
+
+Aufgrund der außerst kurzfristigen Einweisung von ca. 1.500 Staatsgästen (Flüchtlinge) in unsere ehemalige Rehbergklinik, die sich etwa 1,5km außerhalb des Kernortes (ca. 1.680 EW) befindet, gibt es Irritationen. Da die Betroffenen in ihrer zugewiesenen Unterkunft scheinbar noch keinen Internetzugang nutzen dürfen (DSL ist dort vorhanden), suchen sie im Ort nach freien Zugängen. Sankt Andreasberg ist aber recht eng, so dass dann Gruppen von ca. 10 Personen, die mit ihrem Smartphone nach Zugängen suchen, auffallen. In der vorhandenen Konstellation schadet das den Betroffenen, den Andreasbergern (weil hier Ängste geschürt werden), dem Freifunk, da wir noch zu wenig Knoten haben, um die Last sinnvoll zu verteilen. Einige der Knotenanbieter (VPN) haben ihre Knoten daher schon wieder (temporär) abgeschaltet.  
+
+Mein Knoten wird inzwischen auch intensiv genutzt. Aber ich werde ihn nicht abschalten. Aufgrund seiner Außenantennen hat er eine große Reichweite und die Betroffenen Nutzer sind nicht gezwungen, sich direkt vor meiner Tür auf einem Haufen zu versammeln. Ich habe den Uplink beschränkt auf 6M/2M. Downloadtraffic wird auch voll ausgereizt.
+
+====2015-11-21 (Thomas Schmieder) ====
+
+Wir werden zusammen mit den Betreibern der Flüchtingsunterkünkte für **Internationale Treffpunkte** innerhalb des Ortes sorgen, damit  
+  - die Betroffenenen verlässliche Internet-Connectivity-Points erhalten
+  - die Bürger keinen Grund mehr für "Ansammlungen von telefonierenden Männern" haben
+  - es Möglichkeiten des kulturellen Austauschs zwischen den Betroffnen  und den Bürgern gibt
+
+Gepräche mit den betroffenenen Kreisen und Entscheidern wurden bereits geführt (2015-11-21)
+
+====2016-02-15====
+
+Status der Anbindung in der Flüchtlingsunterkunft weiterhin unklar. Dritter oder Vierter Leiter im Amt. Es scheint eine Telekomanbindung vorhanden zu sein. Betreiber hat kein Interesse mit uns zu sprechen.
+
+Knoten in der Hauptstraße werden nun nach und nach wieder in Betrieb genommen. Weiterer Ausbau geplant.
+
+Anfragen an die Stadt bleiben weiterhin unbeantwortet.

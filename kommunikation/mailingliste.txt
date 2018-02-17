@@ -1,0 +1,54 @@
+==== Maillinglisten ====
+
+**Allgemeine Maillingliste**: harz@freifunk.net
+
+Weitere Infos, Anmeldung zum Mitlesen und administrative Verwaltung: [[http://lists.freifunk.net/mailman/listinfo/harz-freifunk.net]]
+
+
+**Technik Maillingliste**: technik@harz.freifunk.net
+
+Befehle (leere Mail an diese Adressen senden):
+
+  * technik@harz.freifunk.net > Mail an die Mailingliste senden
+  * technik-subscribe@harz.freifunk.net > Mailingliste abonnieren (__Achtung__: Muss nochmals bestätigt werden, alle Infos in der Antwort auf die Mail)
+  * technik-digest-subscribe@harz.freifunk.net > Die Mails nur in einer Zusammenfassung lesen
+  * technik-unsubscribe@harz.freifunk.net > Mailingliste abbestellen
+  * technik-help@harz.freifunk.net > Detaillierte Hilfe abrufen
+  * technik-owner@harz.freifunk.net > Listeneigentümer persönlich kontaktieren (geht auch via c.schwarzer@harz.freifunk.net)
+  * technik-index@harz.freifunk.net > Das Archiv abrufen (siehe: [[http://untroubled.org/ezmlm/manual/Accessing-the-Archive.html]])
+
+**Marketing Maillingliste**: marketing@harz.freifunk.net
+
+Befehle (leere Mail an diese Adressen senden):
+
+  * marketing@harz.freifunk.net > Mail an die Mailingliste senden
+  * marketing-subscribe@harz.freifunk.net > Mailingliste abonnieren (__Achtung__: Muss nochmals bestätigt werden, alle Infos in der Antwort auf die Mail)
+  * marketing-digest-subscribe@harz.freifunk.net > Die Mails nur in einer Zusammenfassung lesen
+  * marketing-unsubscribe@harz.freifunk.net > Mailingliste abbestellen
+  * marketing-help@harz.freifunk.net > Detaillierte Hilfe abrufen
+  * marketing-owner@harz.freifunk.net > Listeneigentümer persönlich kontaktieren (geht auch via c.schwarzer@harz.freifunk.net)
+
+**Oberharz Maillingliste**: ober@harz.freifunk.net
+
+Befehle (leere Mail an diese Adressen senden):
+
+  * ober@harz.freifunk.net > Mail an die Mailingliste senden
+  * ober-subscribe@harz.freifunk.net > Mailingliste abonnieren (__Achtung__: Muss nochmals bestätigt werden, alle Infos in der Antwort auf die Mail)
+  * ober-digest-subscribe@harz.freifunk.net > Die Mails nur in einer Zusammenfassung lesen
+  * ober-unsubscribe@harz.freifunk.net > Mailingliste abbestellen
+  * ober-help@harz.freifunk.net > Detaillierte Hilfe abrufen
+  * ober-owner@harz.freifunk.net > Listeneigentümer persönlich kontaktieren (geht auch via s.taubenheim-probst@harz.freifunk.net)
+
+**Vereinsmitglieder Maillingliste**: vereinsmitglieder@harz.freifunk.net\\
+Die Maillingliste dient für Ankündigungen z.B. von Mitgliederversammlungen. Alle Nachrichten werden durch den Vorstand moderiert.
+
+Befehle (leere Mail an diese Adressen senden):
+
+  * vereinsmitglieder@harz.freifunk.net > Mail an die Mailingliste senden
+  * vereinsmitglieder-subscribe@harz.freifunk.net > Mailingliste abonnieren (__Achtung__: Muss nochmals bestätigt werden, alle Infos in der Antwort auf die Mail)
+  * vereinsmitglieder-digest-subscribe@harz.freifunk.net > Die Mails nur in einer Zusammenfassung lesen
+  * vereinsmitglieder-unsubscribe@harz.freifunk.net > Mailingliste abbestellen
+  * vereinsmitglieder-help@harz.freifunk.net > Detaillierte Hilfe abrufen
+  * vereinsmitglieder-owner@harz.freifunk.net > Listeneigentümer persönlich kontaktieren (geht auch via vorstand@harz.freifunk.net)
+
+**Für kleine Besprechungen** tauschen wir uns in eine Wire-Gruppe aus. Schreib einfach auf der Maillingliste eine kurze Nachricht, wir fügen dich dann der Chatgruppe hinzu.

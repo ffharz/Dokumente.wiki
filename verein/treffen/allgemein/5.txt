@@ -1,0 +1,27 @@
+==== 5. FFHarz Treffen vom 06.06.2015 ====
+
+|PAD |[[https://pad.freifunk.net/p/ffhz_treffen_05]] |
+|Sicherung |[[https://harz.freifunk.net/wp-content/uploads/2015/06/ffhz_treffen_05.html|Sicherung]] |
+
+----
+
+Freifunk Harz Treffen am 06.06.2015
+
+  * Firmware entwicklung > ist in Arbeit, erstmal wird die MD-Firmware genutzt und angepasst
+  * SSID "Freifunk" > Wir können harz.freifunk.net und Freifunk gemeinsam nutzen
+  * Sticker (siehe unten)
+  * DNS Server
+  * Infoflyer (Bürger) zum auslegen designen Siehe: http://freifunk-dueren.de/flyer-fuer-den-kreis-dueren/ > ist schön, Bandbreite kann begrenzt werden, getrennte Netzt hervorheben > SVG wird uns per Mail von Düren gesendet
+  * Planung Stand beim Bürgertag (siehe unten)
+  * Finanzierung Webseite (5€/Monat) besprechen > Konto gibt es erst nach der Vereinsgründung, Steffen bezahlt über die Firma
+  * Max organisiert eine Vorstellung in dem Wernigeröder Wirtschaftsausschuss
+
+
+Bürgertag:
+  * Ballenstedt: Corvin kümmert sich darum > Steffen druckt in A3 Karten
+  * Uplink Max und Corvin nutzen ihre Handysims für den Uplink, wir haben nen mobilen FF Router > Vielleicht auch ne Richtfunkverbindung > Max und Steffen kümmert sich
+  * Sticker wurden von Steffen bestellt > 5x5 bei Flyeralarm
+  * Wir nehmen Steffens Router zum anschauen
+  * Wir drucken das WLAN-Netz in A1 oder A0
+  * Steffen besorgt sich einen großen Bildschirm für die Freifunkkarte
+  * Max hat mit Amateurfunkern gesprochen, dadurch wissen wir, so der Stromanschluss und so ist (Stromkabel sind Organisiert) (Dennis kümmert sich)

@@ -1,0 +1,360 @@
+====== Routerkonfiguration Ballenstedt  ======
+
+===== Router Bibliothek =====
+
+Name des Knotens     : Bibliothek_Ballenstedt \\
+Internetverbindung nutzen: ja \\
+Bandbreite begrenzen : nein \\
+Knoten auf der Karte : ja \\
+Breitengrad          : 51.72071446 \\
+Längengrad           : 11.24291092 \\
+Höhenmeter ü.N.      : 215 \\
+Kontakt              : technik@harz.freifunk.net \\
+
+===Info Seite===
+Mac-Adresse          : 30:b5:c2:3e:93:86 \\
+Hardware Model       : TP-Link TL-WR1043N/ND v2 \\
+VPN-Schlüssel        : 9d487ba60f4fa444c15a6801e5b876f882e8ca5dbcf5eae8999c16d0a79dc685
+
+===Remotezugriff Seite===
+SSH Schlüssel        : C. Schwarzer, T. Warnecke, S.Taubenheim-Probst \\
+Passwort             : nein \\
+
+===Privates W-Lan Seite ===
+Privates W-Lan       : nein \\
+
+=== W-Lan seite ===
+2,4GUz \\
+Client-Netz          : ja \\
+Mash-Netz            : ja \\
+Sendeleistung        : Standard \\
+
+=== Netzwerk Seite ===
+IPv4                 : Automatisch (DHCP) \\
+IPv6                 : Automatisch (RA/DHCPv6) \\ 
+Statischer DNS-Server: Leer \\
+Mesh auf dem WAN-Port: nein \\ 
+Mesh auf dem LAN-Port: nein \\
+
+===Automatische Updates Seite===
+Aktivieren           : ja \\
+Branch               : experimental \\
+
+----
+
+===== Router Museum =====
+
+Name des Knotens     : Museum_Ballenstedt \\
+Internetverbindung nutzen: ja \\
+Bandbreite begrenzen : nein \tp\
+Knoten auf der Karte : ja \\
+Breitengrad          : 51.7191027 \\
+Längengrad           : 11.2210442 \\
+Höhenmeter ü.N.      : leer \\
+Kontakt              : technik@harz.freifunk.net
+
+===Info Seite===
+Mac-Adresse          : 14:cc:20:98:17:82 \\
+Hardware Model       : TP-Link TL-WR1043N/ND v2 \\
+VPN - Schlüssel      : 07593b2b45bc0acaa8c46dc9faaaa6beecf502a0c801c5db138863f4b3671eb4 \\
+
+===Remotezugriff Seite===
+SSH Schlüssel        : C. Schwarzer, T. Warnecke, S.Taubenheim-Probst \\
+Passwort             : nein \\
+
+===Privates W-Lan Seite ===
+Privates W-Lan       : nein \\
+
+=== W-Lan seite ===
+2,4GUz \\
+Client-Netz          : ja \\
+Mash-Netz            : ja \\
+Sendeleistung        : Standard \\
+
+=== Netzwerk Seite ===
+IPv4                 : Automatisch (DHCP) \\
+IPv6                 : Automatisch (RA/DHCPv6) \\ 
+Statischer DNS-Server: Leer \\
+Mesh auf dem WAN-Port: nein \\ 
+Mesh auf dem LAN-Port: nein \\
+
+===Automatische Updates Seite===
+Aktivieren           : ja \\
+Branch               : experimental \\
+
+----
+
+===== Richtfunk Schloss =====
+
+Name des Knotens     : Schloss_Ballenstedt \\
+Internetverbindung nutzen: ja \\
+Bandbreite begrenzen : nein \tp\
+Knoten auf der Karte : ja \\
+Breitengrad          : 51.7180019 \\
+Längengrad           : 11.2195064 \\
+Höhenmeter ü.N.      : leer \\
+Kontakt              : technik@harz.freifunk.net
+
+===Info Seite===
+Mac-Adresse          : 68:72:51:12:1e:76 \\
+Hardware Model       : Ubiquiti Nanostation M2 \\
+VPN - Schlüssel      : e9dd0c3bfae40c7ebe1473c7355d44f029be685c97fe312a1be1750ec51b3089 \\
+
+===Remotezugriff Seite===
+SSH Schlüssel        : C. Schwarzer, T. Warnecke, S.Taubenheim-Probst \\
+Passwort             : nein \\
+
+===Privates W-Lan Seite ===
+Privates W-Lan       : nein \\
+
+=== W-Lan seite ===
+2,4GUz \\
+Client-Netz          : ja \\
+Mash-Netz            : ja \\
+Sendeleistung        : Standard \\
+
+=== Netzwerk Seite ===
+IPv4                 : Automatisch (DHCP) \\
+IPv6                 : Automatisch (RA/DHCPv6) \\ 
+Statischer DNS-Server: Leer \\
+Mesh auf dem WAN-Port: nein \\ 
+Mesh auf dem LAN-Port: nein \\
+
+===Automatische Updates Seite===
+Aktivieren           : ja \\
+Branch               : experimental \\
+
+----
+
+===== Richtfunk Schloss 2 =====
+
+Name des Knotens     : Schloss2_Ballenstedt \\
+Internetverbindung nutzen: ja \\
+Bandbreite begrenzen : nein \tp\
+Knoten auf der Karte : ja \\
+Breitengrad          : 51.7180019 \\
+Längengrad           : 11.2195064 \\
+Höhenmeter ü.N.      : leer \\
+Kontakt              : technik@harz.freifunk.net
+
+===Info Seite===
+Mac-Adresse          : 68:72:51:12:20:73 \\
+Hardware Model       : Ubiquiti Nanostation M2 \\
+VPN - Schlüssel      : 5f56ef8079e5889815a87ccc5718ddf1a223a9fc2aae58e125eb68925ed6c3f1 \\
+
+===Remotezugriff Seite===
+SSH Schlüssel        : C. Schwarzer, T. Warnecke, S.Taubenheim-Probst \\
+Passwort             : nein \\
+
+===Privates W-Lan Seite ===
+Privates W-Lan       : nein \\
+
+=== W-Lan seite ===
+2,4GUz \\
+Client-Netz          : ja \\
+Mash-Netz            : ja \\
+Sendeleistung        : Standard \\
+
+=== Netzwerk Seite ===
+IPv4                 : Automatisch (DHCP) \\
+IPv6                 : Automatisch (RA/DHCPv6) \\ 
+Statischer DNS-Server: Leer \\
+Mesh auf dem WAN-Port: nein \\ 
+Mesh auf dem LAN-Port: nein \\
+
+===Automatische Updates Seite===
+Aktivieren           : ja \\
+Branch               : experimental \\
+
+----
+
+====5 GHz Backbone====
+
+===Besonderheiten===
+Die Frequenzen 5620MHz und 5640MHz sind in DE in den Ubiquiti M5 als Sender stillgelegt, da sie im Haupt-Radarbereich liegen. Die Frequenzen 5600MHz und 5660MHz liegen im "Radar-Randbereich" und können benutzt werden. Es könnte jedoch zu Störungen kommen.
+
+===gemeinsame Daten===
+  * Netz: 172.16:0.0/16
+  * GW: 172.16.255.254
+  * Zugangsdaten:
+  * Benutzername: FFHARZ
+  * Passwort: TroLLze13
+  * Kanal-Bandbreite: 20MHz
+
+===Schloss <-> Rathaus===
+  * Name: Schloss1
+  * SSID: FFSCHLOSS1
+  * IP: 172.16.100.50
+  * Modus: Accesspoint
+  * Frequenz: 5500 MHz (Kanal 100)
+  * WPA2 Key: YYGKxcwY7TTy
+
+  * Name: Rathaus1
+  * SSID: FFSCHLOSS1
+  * IP: 172.16.100.51
+  * Modus: Station
+  * Frequenz: 5500 MHz 
+  * WPA2 Key: YYGKxcwY7TTy
+  * Entfernung: 1,6 Miles
+
+  * Name: Rathaus1
+  * SSID: FFSCHLOSS1
+  * IP: 172.16.100.60
+  * Modus: Station
+  * Frequenz: 5500 MHz 
+  * WPA2 Key: YYGKxcwY7TTy
+  * Entfernung: 1,6 Miles
+
+===Schloss <-> Stadtmuseum===
+  * Name: Schloss2
+  * SSID: FFSCHLOSS2
+  * IP: 172.16.100.52
+  * Modus: Accesspoint
+  * Frequenz: 5540 MHz (Kanal 108)
+  * WPA2 Key: POjthqDs7Zjz
+
+  * Name: Stadtmuseum1
+  * SSID: FFSCHLOSS2
+  * IP: 172.16.100.53
+  * Modus: Station
+  * Frequenz: 5540 MHz (Kanal 108)
+  * WPA2 Key: POjthqDs7Zjz
+  * 
+===Schloss <-> Touristinformation===
+  * Name: Schloss3
+  * IP: 172.16.100.54
+  * Modus: Accesspoint
+  * Frequenz: 5580 MHz (Kanal 116)
+  * WPA2 Key: ET2XfYRzAcdU
+
+  * Name: Touristinformation1 (**DEFEKT**)
+  * IP: 172.16.100.55
+  * Modus: Station
+  * Frequenz: 5580 MHz (Kanal 116)
+  * WPA2 Key: ET2XfYRzAcdU
+  * Entfernung: 1,2Miles
+
+===Rathaus <-> Oberer Turm===
+  * Name: Rathaus2
+  * IP: 172.16.100.56
+  * Modus: Access-Point
+  * Frequenz: 5660 MHz (Kanal 132)
+  * WPA2 Key: PDQZCQsnN7RT
+ 
+  * Name: Oberer_Turm1
+  * IP: 172.16.100.57
+  * Modus: Station
+  * Frequenz: 5660 MHz (Kanal 132)
+  * WPA2 Key: PDQZCQsnN7RT
+  * Entfernung: 0,2Miles
+  * 
+===Rathaus <-> Marktturm===
+  * Name: Rathaus3
+  * IP: 172.16.100.58
+  * Modus: Access-Point
+  * Frequenz: 5700 MHz (Kanal 140)
+  * WPA2 Key: oJoht3ahZiTh
+
+  * Name: Marktturm1
+  * SSID: FFMARKTTUM1
+  * IP: 172.16.100.59
+  * Modus: Station
+  * Frequenz: 5700 MHz (Kanal 140) --> scan
+  * WPA2 Key: oJoht3ahZiTh
+
+==== 2,4 GHz Sektorantennen ====
+===Schloss===
+  * Schloss_West
+  * Position: 51.71842,11.21795
+
+  * Schloss_Mitte
+  * Position: 51.7184,11.21821
+
+  * Schloss_Ost
+  * Position: 51.71835,11.21832
+===Bauhof===
+  * Bauhof_Ballenstedt
+  * Position: 51.72095,11.23092
+===Touristinformation===
+  * Touristinformation
+  * Position: 51.72098,11.23482
+===Oberer Turm===
+  * Oberer_Turm_Nord
+  * Position: 51.72113,11.23835
+
+  * Oberer_Turm_Ost
+  * Position: 51.7211,11.23839
+  * Abgebaut (6.11.2016)
+
+  * Oberer_Turm_Sued
+  * Position: 51.72108,11.23835
+
+  * Oberer_Turm_West
+  * Position: 51.7211,11.23831
+===Rathaus===
+  * Rathaus_Nord
+  * Position: 
+
+  * Rathaus_Ost
+  * Position: 51.72079,11.24129
+
+  * Rathaus_Sued
+  * Position: 51.72078,11.24125
+
+  * Rathaus_West
+  * Position: 51.72079,11.24121
+===Marktturm===
+  * Marktturm_Nord
+  * Position: 51.72081,11.24306
+  * Angebaut Defekt (6.11.2016)
+
+  * Marktturm_Ost
+  * Position: 51.72079,11.2431
+  * Kanal: 11
+
+  * Marktturm_Sued
+  * Position: 51.72076,11.24307
+  * Kanal: 2
+
+  * Marktturm_West
+  * Position: 51.72079,11.24303
+  * Kanal: 6
+===Stadtmuseum===
+Museum_Allee
+Position: 
+
+====Switches====
+===Schloss===
+  * Modell: Tough Switch PoE TS-8-POE
+  * Management IP: 172.16.100.11
+===Stadtmuseum===
+  * Modell: Tough Switch PoE TS-5-POE
+  * Management IP: 172.16.100.12
+===Touristinformation===
+  * Modell: Tough Switch PoE TS-5-POE
+  * Management IP: 172.16.100.13
+===Rathaus===
+  * Modell: Tough Switch PoE TS-8-POE
+  * Management IP: 172.16.100.14
+===Oberer_Turm===
+  * Modell: Tough Switch PoE TS-5-POE
+  * Management IP: 172.16.100.15
+===Marktturm===
+  * Modell: Tough Switch PoE TS-5-POE
+  * Management IP: 172.16.100.16
+  * 
+
+===== Richtfunk Schloss (M5) Nr. 1 =====
+
+Benutzer: FF-Admin1 \\
+Passwort: <decrypt>U2FsdGVkX18Fh/Qum3DFI0jtLMqnw3y5NlZFnM03atU=</decrypt>
+
+Koordinaten sind hinterlegt. Firmware aktuell?
+
+
+===== Verbaute Kabel =====
+^ Länge ^ Anzahl ^
+| 2m | 8 |
+| 5m | 12 | 
+| 10m | 9 |
+    

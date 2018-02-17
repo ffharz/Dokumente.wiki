@@ -1,0 +1,53 @@
+==== 4. Technik Treffen vom 11.02.2016 ====
+
+|PAD |[[https://pad.freifunk.net/p/ffhz_technik_treffen_11022016]]|
+|Sicherung |[[https://harz.freifunk.net/wp-content/uploads/2016/01/ffhz_technik_012016.html]] |
+
+----
+Techniktreffen 11.02.2016
+Ballenstedt kleiner Gasthof
+
+
+Themenvorschläge:
+  - DNS: 
+    - Wie weiter? Nur LDAP Authentifizierung über Gruppe und per Webinterface die Zonen verwalten oder die Zonen in ldap verwalten?
+    - Die Dateien für bind könnten schon manuell vorbereitet werden und die Anbindung an das Git erfolgen.
+    
+
+  - Namensvergabe: 
+     - Ortsteile ok? BSU Bad Suderode, GER Gernrode usw.
+
+  - <del>Stand: openvpn</del>
+  - Anleitungen:
+    - <del>Wie komme ich in das Wiki?</del>
+    - <del>Wie verwende ich git?</del>
+    - <del>Wo finde ich welche Daten?</del>
+    - <del>Gloun Firmware - mit Danny?</del>
+  - <del>Schulung (?)</del>
+  - <del>ETQ Server (batman-adv 2015)</del>
+  - <del>exitnode - Litauen(?) - yourserver.se - 62b0a43cdb.vps.yourserver.se</del>
+  - <del>Corvin - wie geht es (?)</del>
+  - Ballenstedt: Technik Vorort besichtigen
+
+
+Festlegungen:
+
+  - DNS - Auth am LDAP - Generierung der Zonendatei über einen Webserver
+    - Es wird nach Orten gegliedert
+    - es gibt entsprechen Ortsadmin - Verwaltung der DNS wird darüber durchgeführt (z.B. quedlinburg.ffharz)
+  - <del>Corvin schreibe yourserver.se an wegen umzug von Litauen nach Schweden > done</del>
+  - <del>Steffen kontaktiert Jugendclub Ballenstedt Termin Vorort vereinbart</del>
+  - Corvin Anleitungen - ich mache dann Präsentation und biete Schulung
+    - Schulung über Teamviewer mit Präsentation
+    - ETQ Server - wird als Beispiel für batman-adv
+    - neue Gluon Firmware für neuen Server
+  - Aufkleber - Steffen druckt, Corvin kümmert sich mit Thomas S.
+  - Besichtigung in Ballenstedt am WE im Technik (doodle für Termin in Ballenstedt)
+    - Wie funktioniert was? - Doku mitnehmen
+  - Überwachung des Backbones:
+    - Überwachungsystem mit Raspberry oder GL Inet 6416a
+    - Als Überwachungssystem z.B. icinga oder nagios
+  - <del>Namen von Routern - Liste wird erstellt (nach Autokennzeichen?)</del> - Hat sich erledigt und wird nicht für Statistik  benötigt. -> siehe freifunk-karte.de <- wird an GPS fest gemacht
+
+Nächste Termine:
+    - Technik Treffen in Blankenburg 02.03.2016 / 17:00 Uhr

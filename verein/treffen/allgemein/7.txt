@@ -1,0 +1,97 @@
+==== 7. FFHarz Treffen vom 13.08.2015 ====
+
+|PAD |[[https://pad.freifunk.net/p/ffhz_treffen_07]] |
+|Sicherung |[[https://harz.freifunk.net/wp-content/uploads/2015/08/ffhz_treffen_07.html|Sicherung]] |
+
+----
+Freifunk Harz Treffen am 13.08.15 in Ballenstedt
+
+Anwesend: Corvin, Max. Rene, Harry, Steffen T.-P., Thomas W., Christian, Thomas S., Danni, Helmut
+
+Abgesprochen:
+    
+
+  * Weitere Planung für Ballenstedt
+  * andere Standorte als eigene "Projekte" planen
+  * 7 Standorte in QLB müssen von Hand upgedatet werden
+  * Vorstellung
+  * Vortrag in Wernigerode (SPD): Aufklärungsarbeit muss geleistet werden
+  * Thale: Hexentanzplatz wird Internet benötigt, könnte auch ein Projekt sein
+  * Spendenquittungen: 12 Router  werden von Rene gesponsert (pro Jahr): Vermieten statt Spenden?
+  * Redundanz bei den Personen/Verantwortlichen
+  * Treffen sollten an variablen Orten sein
+  * in 2 Wochen kann das Projekt Flüchtlinge in QLB los gehen -> Presse wird kommen
+  * Auf Kosten des Vereins - Hardware ist bestimmt bei den Vereinsmitgliedern vorhanden
+  * Ökogarten anspechen
+  * Treffen Halle: Vernetzungstreffen ist cool, klein, meiste sind beim Camp; keiner Fährt
+  * Nochmals gegen SSID "Freifunk" entschieden
+  * OpenVPN machen Steffen und Danni
+  * Maik Schmalle, Danni -> benötigen eigene Postfächer (erledigt)
+  * Zu Technik Mailadresse hinzufügen: Maik Schmalle, Danni (erledigt)
+  * 4 Ansprechpartner für die Git-Peers festgelegt (Corvin, Steffen, Danni, Maik S.)
+  * Pad für Anfragen von Firmen und Privatpersonen soll eingerichtet werden
+  * Nochmals gegen SSID "Freifunk" entschieden
+  * Den Namen "Harzkreis" raus machen! > aus ML entfernt (Corvin)
+  * Signatur -> Max hat da mal was angefangen... Steffen macht da was
+  * Max kümmert sich primär um die Pressearbeit, Steffen macht die Präsentationen
+  * Firmware: Steffen sagt Thomas S. seine Infos, er kümmert sich darum
+  * Peter Osten -> Max kümmert sich um neue Version, in QLB Thomas W. und Helmut
+  * SSH Keys: um von außen drauf zu kommen, soll später mal besprochen werden
+  * Forum soll über das Netz zur Verfügung gestellt werden > Steffen kümmert sich > Discourse findet Corvin gut
+  * Git intern für Technik-Bereich aufsetzen
+  * Zaraffa intern > Steffen richtet ein
+  * GPGP Party organisieren
+  * Postfach und Konto ist dank Max beantragt
+  * Stadt für Stadt angehen. Erst QLB und Ballenstedt > Dann die anderen Standorte als Projekte
+  * Filesharing (P2P) wird auf dem Gateway ausgeschaltet (keine Gegenstimme) (Wir sagen: verboten, sondern kein Angebot)
+
+
+Soziale Medien:
+
+  * Corvin und Max, evtl. Thomas W. retweeten / teilen die Beiträge
+  * Corvin ist Hauptverantwortlich, Max dokumentiert die Treffen
+  * FB: Viel teilen hilft!
+  * Gruppen -> mit Admins vorher absprechen
+  * Hashtags nutzen, nur wenige!
+
+Interne Dienste:
+
+  * Steffen wünscht sich interne Pads, Mitgliederverwaltung, Git, VPN Dienste, Foren, P2P Netzwerke
+  * start.ffhz als Domain geplant
+
+Steffen brauch Unterstützung bei dem neuen Gateway:
+
+  * Namen nach Sponsor
+  * dringend benötigt
+  * Thomas W. tritt an QLB und an seinen Chef heran
+  * Steffen T.-P. stellt Rechnungen für Städte aus
+  * DNS extern, nicht mit anderem auf einen Server
+  * 2. GW braucht nen neuen Tunnel
+  * Das letzte GW hat nen guten Monat gedauert einzurichten. Firmware ca. 1 Woche
+
+ICVPN
+
+  * läuft derzeit
+  * Problem mit den IPs
+
+Sankt Andreasberg:
+
+  * mit IHS soll Kontakt aufgenommen werden
+  * Vor Ort brauchen wir nen Ansprechpartner
+  * Erneuter Vortrag ist möglich
+
+Werbematerial:
+
+  * neuer Flyer sollte erstellt werden (für Gewerbe und Bürger extra)
+  * Anleitung von MD soll auf Webseite genutzt werden
+  * RFH Video gehört auf Webseite
+  * Webseite wird von Corvin und Thomas S. betrieben
+  * Visitenkarten werden benötigt (Max kümmert sich darum), Funktionen weg lassen
+  * Dateimanager: OwnCloud (Steffen kümmert sich), eigener Server soll genutzt werden
+  * Rene und Corvin kümmern sich generell um Werbematerial
+  * via eBay Kleinanzeigen etc. Leute suchen
+
+Kosten Hardware:
+
+  * Fördermitglieder 2 Jahre + free Router laut Gründungsprotokoll
+  * einheitliche Stategie sollten wir machen, mehr absprechen

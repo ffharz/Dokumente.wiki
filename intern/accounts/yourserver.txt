@@ -1,0 +1,6 @@
+**Alle Server wurden Mitte 2016 gekündigt.**
+
+Email Address: server@harz.freifunk.net \\
+Password: <decrypt>U2FsdGVkX19LoW43pjGRIYQXO/Zz3iQ90BBTIOfqV8s=</decrypt>
+
+To login, visit [[https://www.yourserver.se/portal]] 

@@ -1,0 +1,12 @@
+=== ipredator ===
+
+<note warning>wird nicht mehr verwendet</note>
+^User |ffharz |
+^PWD |<decrypt>U2FsdGVkX1/iwBK3UmhhD4b5/7fxHVkekPgHSG4lpTo=</decrypt> |
+^E-Mail |technik@harz.freifunk.net |
+^Login |https://ipredator.se |
+^Server |GW1 |
+
+  * damit der Verkehr nach außen funktioniert, müssen die **NAT Server** genommen werden 
+**
+Derzeit wird via PayPal (Bankkonto) bezahlt.**

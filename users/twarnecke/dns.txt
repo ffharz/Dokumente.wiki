@@ -1,0 +1,8 @@
+====== DNS ======
+
+Für interne Dienste und Dienste von Nutzern im Freifunk-Netz können über
+[[mailto:technik@harz.freifunk.net|technik@harz.freifunk.net]] Adressen
+beantragt werden. Interne Dienste der Freifunk-Harz-Community verwenden
+die Subdomain ''service.ffharz''. Nutzer können Domain Namens der
+Subdomain ''ORT.ffharz'' bekommen wobei ''ORT'' für das Kürzel des
+Standortes steht (z.B. //STA// für //Sankt Andreasberg//).

@@ -1,0 +1,4 @@
+==== Anleitungen ====
+~~NOCACHE~~
+<catlist anleitungen: -excludeOnTitle -noHead -sortAscending -addPageButtonEach>
+[[https://harz.freifunk.net/mitmachen/|Router einrichten für Einsteiger]]

@@ -1,0 +1,27 @@
+===== Infos =====
+
+==== SSH - Keys ====
+
+auf dem Router liegen die SSH-Keys im Ordner **/etc/dropbear/** in der Datei **authorized_keys** 
+
+
+----
+
+
+==== Router Firmware aktualisieren ====
+
+Sollte schon eine halbwegs aktuelle Firmware installiert sein, so genügt ein:
+
+  autoupdater -f
+
+Andernfalls:
+
+Im folgenden Beispiel für einen TP-Link WR841n Version 9 auf die aktuellste Version der Ruhrgebiets Firmware. Das Image muss gegen das richtige Image eures Routers ausgetauscht werden, wenn es ein anderer Router als 841v9 ist (http://fw.harz.freifunk.net/ar71xx/stable/images/sysupgrade/)
+
+Zum Upgraden auf den aktuellsten Stand einfach per SSH auf den Router und folgende Schritte ausführen:
+
+  cd /tmp/
+  wget http://fw.harz.freifunk.net/ar71xx/stable/images/sysupgrade/gluon-xxxxx-tp-link-tl-wr841n-nd-v9-sysupgrade.bin
+  echo 3 > /proc/sys/vm/drop_caches
+  sysupgrade gluon-ffrg-0.5-tp-link-tl-wr841n-nd-v9-sysupgrade.bin
+

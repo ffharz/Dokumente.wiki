@@ -1,0 +1,36 @@
+====== Mailsystem ======
+
+===== Mailadresse beantragen =====
+
+Alle Vereinsmitglieder können eine eigene, schicke @harz.freifunk.net Mailadresse beantragen:
+
+  * Es kann eine Weiterleitung oder ein eigenes Postfach eingerichtet werden
+  * Der Name hat (aus Gründen der Einheitlichkeit) immer folgendes Schema: v.nachname@harz.freifunk.net
+  * Das Passwort kann leider nicht von dem Nutzer frei gewählt werden, sondern wird bei der Einrichtung festgelegt. Daher soltest du einen sicheren Weg zur Übermittlung nennen: Threema, PGP, TextSecure oder Notfalls SMS
+
+Wenn du dich bei allen Punkten entschieden hast, sende eine Mail an: technik@harz.freifunk.net mit folgenden Angaben: Postfach oder Weiterleitung? Name? Weg zur Passwortübermittlung?
+
+===== Zugangsdaten =====
+
+Webmail: [[https://webmail.peacock.uberspace.de]], auch erreichbar über [[http://harz.freifunk.net/mail]] \\
+Benutzername: ffharz-[NAMEVORDEM@ZEICHEN]
+
+**Zugangsdaten:**
+
+Server: peacock.uberspace.de \\
+Benutzername und Passwort ist das selbe ^^
+
+ 	Wir unterstützen POP3, IMAP und SMTP AUTH – es muss SSL- oder TLS-Verschlüsselung aktiviert werden, da wir grundsätzlich keine unverschlüsselten Verbindungen unterstützen.
+
+  * Für die Nutzung von POP3 verwende bitte den Standardport 110 mit TLS, oder den Standardport 995 mit SSL.
+  * Für die Nutzung von IMAP verwende bitte den Standardport 143 mit TLS, oder den Standardport 993 mit SSL.
+  * Für Relaying via SMTP AUTH benutze bitte den Standardport 587 (SMTP Submit) mit STARTTLS gemäß RFC 4409; die Ports 25 bzw. 465 (SSL) sind für die Anlieferung von Mails durch andere Mailserver da und sind nicht zum Relaying geeignet.
+
+
+===== tech. Hintergrund =====
+
+Siehe: [[https://wiki.uberspace.de/mail]]
+
+===== Mailadressen der Vereinsmitglieder =====
+
+Siehe [[intern:mitglieder|Mitglieder]]. Ansonsten einfach nachfragen: [[https://harz.freifunk.net/kontakt]]

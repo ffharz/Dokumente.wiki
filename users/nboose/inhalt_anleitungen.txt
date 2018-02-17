@@ -1,0 +1,78 @@
+<html>
+<style>
+ST1{
+   u: #dc0067;
+   color: #dc0067;
+   font-weight: bold;
+   padding: 0;
+   line-height: 1.4;
+   clear: left;
+   font-size: 2em;
+   margin: 0 0 .444em;
+   text-decoration: underline;
+   }
+</style>
+<ST1>Anleitungen</ST1><p></p>
+</html>
+
+<html>
+  <head>
+     <style>
+     table, th,td {
+  border: none;
+  background: none;
+}
+.AnlUeber {
+    cursor: default;
+    display: inline-block;
+    text-align: center;
+    color: #fff;
+    background-color: #dc0067;
+    border: none; 
+    padding: 0.4em 0.9em;
+    text-decoration: none;
+    font-size: 1.5em;
+    border-radius: 0.6em;
+    margin: 0.3em;
+}
+th   {
+          border-bottom: 0.15em solid #009ee0;
+         }
+     </style>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <th style="width:1%"><center><a class="AnlUeber"><span>Allgemein</span></a></center></th>
+        <th style="width:1%"><center><a class="AnlUeber"><span>Router</span></a></center></th>
+        <th style="width:1%"><center><a class="AnlUeber"><span>Gateway</span></a></center></th>
+        <th style="width:1%"><center><a class="AnlUeber"><span>OpenLDAP</span></a></center></th>
+      </tr>
+      <tr>
+        <td>
+            <ul> <li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=anleitungen:git:gitlab" title="GitLap">GitLap</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=anleitungen:technik" title="Freifunk-Technik">Freifunk-Technik</a>
+            </li></ul></td>
+        <td>
+            <ul> <li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="https://harz.freifunk.net/anleitung/" title="Erstinstallation">Erstinstallation</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=anleitungen:router:configmode" title="Configmode">Configmode</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=anleitungen:router:fastd" title="Fastd">Fastd</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=anleitungen:router:flashen_updaten_retten" title="Updaten">Updaten</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=anleitungen:router:original_firmware_flashen" title="Original Firmware Flashen">Original Firmware Flashen</a>
+            </li></ul></td>
+        <td>
+            <ul> <li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=anleitungen:gateway:gateway_einrichten" title="Gateway einrichten">Gateway einrichten</a>
+            </li></ul></td>
+        <td>
+            <ul> <li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=anleitungen:openldap:kompilieren" title="Anleitung Kompilieren">Anleitung Kompilieren</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=anleitungen:openldap:einrichtung" title="OpenLDAP Einrichtung">OpenLDAP Einrichtung</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=anleitungen:openldap:suchfilter" title="OpenLDAP - Suchfilter">OpenLDAP - Suchfilter</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=anleitungen:openldap:pam_ldap" title="PAM mit LDAP">PAM mit LDAP</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=anleitungen:openldap:ssh_pulickey">Einrichtung Openssh mit Public Key</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=anleitungen:openldap:ldapadmin_template" title="Freifunk-Template für LDAPAdmin">Freifunk-Template für LDAPAdmin</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=anleitungen:openldap:testsystem" title="TestSystem & Beispiele">TestSystem & Beispiele</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=anleitungen:openldap:ssl_tls" title="SSL und TLS in OpenLDAP">SSL und TLS in OpenLDAP</a>
+            </li></ul></td>
+      </table>
+  </body>
+</html>

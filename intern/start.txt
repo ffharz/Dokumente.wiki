@@ -1,0 +1,3 @@
+==== Intener Bereich ====
+~~NOCACHE~~
+<nspages -h1 -subns -exclude:start>

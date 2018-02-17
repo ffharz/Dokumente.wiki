@@ -1,0 +1,6 @@
+====== schlechter Empfang? ======
+
+Hier müssen wir unterscheiden, ob ein schwaches WLAN-Signal vorliegt oder eine zu schwache Internetanbindung des WLANs. In beiden Fällen kann ggf. durch geeigente Nachrüstung und bessere Platzierung von Funkeinrichtungen für Abhilfe gesorgt werden.
+
+Zuerst ist zu prüfen, wie weit der nächste Router entfernt ist. Dazu kann die [[https://map.harz.freifunk.net/|Karte]] hilfreich sein. Es sind aber nicht alle Router dort verzeichnet. Danach empfiehlt es sich mit dem jew. Standortbetreiber Kontakt aufzunehmen.
+

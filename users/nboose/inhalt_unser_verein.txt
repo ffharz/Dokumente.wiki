@@ -1,0 +1,66 @@
+<html>
+<style>
+ST1{
+   u: #dc0067;
+   color: #dc0067;
+   font-weight: bold;
+   padding: 0;
+   line-height: 1.4;
+   clear: left;
+   font-size: 2em;
+   margin: 0 0 .444em;
+   text-decoration: underline;
+   }
+</style>
+<ST1>Unser Verein</ST1>
+<p><ST1>Freifunk Harz e.V.</ST1></p>
+</html>
+Wir haben am 7. März. 2015 den gemeinnützigen Verein Freifunk Harz gegründet. Es ist keine Voraussetzung, im Verein [[verein:mitglied_werden|Mitglied]] zu sein, um bei Freifunk mitzumachen.\\ \\ \\
+<html>
+  <head>
+     <style>
+     table, th,td {
+  border: none;
+  background: none;
+}
+.AnlUeber {
+    cursor: default;
+    display: inline-block;
+    text-align: center;
+    color: #fff;
+    background-color: #dc0067;
+    border: none; 
+    padding: 0.4em 0.9em;
+    text-decoration: none;
+    font-size: 1.5em;
+    border-radius: 0.6em;
+    margin: 0.3em;
+}
+th   {
+          border-bottom: 0.15em solid #009ee0;
+         }
+     </style>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <th style="width:1%"><center><a style="text-align: center;color: #fff;" class="AnlUeber"><span>Allgemein</span></a></center></th>
+        <th style="width:1%"><center><a style="text-align: center;color: #fff;" class="AnlUeber"><span>Verein</span></a></center></th>
+        </tr>
+      <tr>
+        <td>
+            <ul> <li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=verein:worum_gehts" title="Worum geht es">Worum geht es</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=verein:aufgabenliste_allgemein" title="Allgemeine Aufgabenliste">Allgemeine Aufgabenliste</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=verein:mitglied_werden" title="Mithelfen">Mithelfen</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=verein:treffen:start" title="Treffen">Treffen</a>
+            </li></ul></td>
+        <td>
+            <ul> <li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=verein:geschichte" title="Geschichte des Vereins">Geschichte des Vereins</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=verein:vereinssatzung" title="Vereinssatzung">Vereinssatzung</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=verein:vereinsmitglied_werden" title="Vereinsmitglied werden">Vereinsmitglied werden</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=verein:vereinskonto_spenden" title="Vereinskonto/Spenden">Vereinskonto/Spenden</a>
+            </li><li><a style="line-height: 2.3em; color: black; margin: 0.5em;" href="doku.php?id=verein:unterstuetzer" title="Unterstützer des Vereins">Unterstützer des Vereins</a>
+            </li></ul></td>
+      </table>
+  </body>
+</html>

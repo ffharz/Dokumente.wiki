@@ -1,0 +1,49 @@
+==== 10. FFHarz Treffen vom 18.05.2016 ====
+
+|PAD |[[https://pad.freifunk.net/p/ffhz_vorstand_20160518]] |
+|Sicherung |[[https://harz.freifunk.net/wp-content/uploads/2016/05/ffhz_vorstand_20160518.html|Sicherung]] |
+
+----
+
+Treffen in Blankenburg am 18.05.2016
+
+Anwesend: 
+Max Mischorr
+Steffen Kallus
+Corvin Schwarzer
+Thomas Warnecke
+Maik Schmalle
+Danny Nickel
+Steffen TP
+
+Themenvorschläge:
+    - Providerstatus und entsprechende Lösung wegen der Gemeinützigkeit
+    - Tag der Vereine - entsprechende Events
+    -- Sommerfest (?)
+    - evtl. Bericht vom WCW
+    - Vereinsmesse Ballenstedt planung
+    
+Themen besprochen:
+    - aktuelle Satzung lässt nicht zu, das wir Server betreiben
+    -- Änderung der Satzung des Vereins
+    -- seperates Unternhemen
+    --- Idee der eG vorgestellt
+    --- Refinanzierung - über Freifunk Projekt 
+    --- Providerstatus - Option aus Outgoing Provider für Freifunk
+    - Tag der Vereine / Sommerfest
+    --  Events bieten / zum Beispiel Festplattenweitwurf
+    -- Rücksprache mit Märkten / vielleicht Themen
+    - Ballenstedt - Vereinsmesse
+    -- Vortrag: 15:15 Uhr
+    -- Begehung nach Präsentation
+    -- Harry Hesse, Corvin Schwarzer, Maik tw., Thomas Warnecke baut mit auf
+    - Kontakt mit Herr Steffen, wegen Bauhof - Reperatur der Ubi
+    
+
+Festlegungen:
+    - Unternehmensziele definieren
+    - Satzungsvorschläge für eG
+    - Gesetzliche Vorgaben für die eG prüfen
+    - Business Plan - (alle - Ideen für BP und dazu entsprechende Kosten recherchieren)
+    - Vorschläge für die Satzungsänderung (Max /Corvin- Ende Juli / Mitte August - Mitgliederversammlung)
+    
