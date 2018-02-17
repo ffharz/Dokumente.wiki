@@ -1,4 +1,0 @@
-====== Andrijan Möcker ======
-Anleitungen und so.
-
-<catlist users:amoecker: -excludeOnTitle -noHead -sortAscending>

@@ -1,7 +1,0 @@
-=== Allgemein ===
-
-^ Name      ^ Beschreibung       ^ Server        ^ IP         ^ Access         ^
-| gw1    | Gateway1    | tux-mania.support.gw1.ffharz       | 10.7.0.2       | Steffen     ^    
-| gw2   | Gateway2    | lebenshilfe.quedlinburg.gw2.ffharz      | 10.7.0.3       | Thomas W., Steffen ^
-| gw3   | Gateway3    | stadtwerke.quedlinburg.gw3.ffharz      | 10.7.0.4       | Thomas W., Steffen ^
-| gw4   | Gateway4    | etq.quedlinburg.gw4.ffharz      | 10.7.0.5       | Thomas W., Steffen, Christian ^

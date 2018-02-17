@@ -1,5 +1,0 @@
-====== Ubiquitis unbricken ======
-Jedes Firmwareupdate kann schief gehen und Access Points zeitweilig zum Briefbeschwerer machen. Das ist jedoch kein Grund zu verzweifeln, denn oft kann man die Geräte wieder in Ordnung bringen. Wie, ist auf den Unterseiten beschrieben.
-Sollte irgendein Gerät fehlen, könnt ihr es gerne in Blankenburg abgeben und ich schaue es mir bei Zeit an.
-
-<catlist users:amoecker: -excludeOnTitle -noHead -sortAscending>
