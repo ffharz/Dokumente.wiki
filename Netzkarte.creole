@@ -1,0 +1,6 @@
+|Beschreibung:  |Hier findet ihr eine Karte mit allen verfügbaren Knoten, die zur Zeit online sind. Diese Karte wird alle 20 Minuten aktualisiert  |
+|interner Link: | -  |
+|externer Link: |**[[http://harz.freifunk.net/map]]** |
+
+
+
