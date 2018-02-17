@@ -1,0 +1,7 @@
+|Beschreibung:  |Hier findet ihr Informationen zu dem Freifunk Router, mit dem ihr verbunden seid.  |
+|interner Link: |**[[http://knoten.ffharz]]**\\ **[[http://[fd0e:8db3:d50a::1] ]]**\\ **[[http://10.7.0.1]]** |
+|externer Link: |Aus technischen Gründen nicht vorhanden, außer es wurde bei dem Router ein Passwort/SSH Key hinterlegt. |
+
+
+
+
