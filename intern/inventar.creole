@@ -1,7 +1,0 @@
-==== Inventar / Leihgeräte ====
-
-ein Übergabe Formular für einen Test bei Interessenten findet ihr hier 
-
-^Name                     ^Typ                         ^Passwort           ^Seriennummer / ID ^MAC-Adresse       ^Eigentum von ^Gelagert/Im Einsatz bei     ^
-|FFHARZ_Leihgeraet_841ND  |TP-Link TL-WR841ND Ver:10.0 |bacith49&tesset68( |2156334008875     |C4-E9-84-FD-27-F2 |tuxmania     |tuxmania/Blakenburg  |
-|FFHARZ_Leihgeraet_1043ND |TP-Link TL-WR1043ND Ver:3.0 |jectur73(ilityp36@ |2159744007938     |F4-F2-6D-85-DD-74 |tuxmania     |tuxmania/Blakenburg |

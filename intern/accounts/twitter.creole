@@ -1,8 +1,0 @@
-=== Twitter ===
-
-offizieller Account
-
-Link: [[https://twitter.com]] \\
-Benutzer: Freifunk_Harz \\
-Passwort: <decrypt>U2FsdGVkX19a7QI48cHio0r8GtuW9ngNxdVOa1C+bh4=</decrypt> \\
-Rücksetznummer: Corvins Handy: 015256316009

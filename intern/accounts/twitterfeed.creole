@@ -1,7 +1,0 @@
-=== Twitterfeed ===
-
-Ist dafür da das die Aktuellen Commits aus dem GITLab auf Twitter gepostet werden 
-
-Link: [[http://twitterfeed.com/|twitterfeed.com]] \\
-Benuter: technik@harz.freifunk.net \\
-Passwort:<decrypt>U2FsdGVkX19copASgT6uayUBnDG+I8bgvUeC6ZwPBtQ=</decrypt> \\

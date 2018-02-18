@@ -1,3 +1,0 @@
-==== Projekt Hardwareeinstellungen ====
-
-<nspages -h1 -exclude:start>

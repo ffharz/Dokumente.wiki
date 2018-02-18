@@ -8,9 +8,6 @@ Wenn du uns direkt fragen möchtest, findest du [[:kommunikation:|hier]] die Kon
   * https://wiki.luebeck.freifunk.net/FAQ/Benutzung
   * https://forum.freifunk.net/
 
-~~NOCACHE~~
-<catlist faq: -excludeOnTitle -noHead -sortAscending>
-
 Deutschlandweite Hilfe:
 
   * [[https://forum.freifunk.net/|allgemeines Freifunk-Forum]]

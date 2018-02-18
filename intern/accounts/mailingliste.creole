@@ -1,5 +1,0 @@
-=== Maillingliste ===
-
-Link: [[http://lists.freifunk.net/mailman/admin/harz-freifunk.net]] \\
-Moderationsanträge verwalten: [[http://lists.freifunk.net/mailman/admindb/harz-freifunk.net]] \\
-Passwort: <decrypt>U2FsdGVkX18D6m6xH40b1Jv01CTO3aFstHVg9h0aCvQ=</decrypt> \\

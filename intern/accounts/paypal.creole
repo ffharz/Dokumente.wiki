@@ -1,7 +1,0 @@
-=== Paypal ===
-
-Spenden@harz.freifunk.net oder PayPal@harz.freifunk.net
-
-Spendenlink: [[https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=paypal%40harz%2efreifunk%2enet&lc=DE&item_name=Freifunk%20Harz%20e%2eV%2e&no_note=0&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHostedGuest]]
-
-Passwort: <decrypt>U2FsdGVkX19mqnB2PQwIGFKePXVJ9LbK55VIKQ9kwwQONM3deSdMmSvoVJB7+f4T</decrypt> \\

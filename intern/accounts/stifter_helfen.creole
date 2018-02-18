@@ -1,5 +1,0 @@
-=== Stifter Helfen ===
-
-Login-Page: [[http://stifter-helfen.de/]] \\
-Benutzername: Frei.Funker.Harz \\
-Passwort: <decrypt>U2FsdGVkX19ErsZKizzpbYrFK5+/4jnMx6wZd2enEJhjiyR0oWuvPc+x8dvtNfkO</decrypt>

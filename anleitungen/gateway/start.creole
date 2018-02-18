@@ -1,4 +1,0 @@
-==== Gateway Anleitungen ====
-
-~~NOCACHE~~
-<nspages -h1 -textPage="" -exclude:start>

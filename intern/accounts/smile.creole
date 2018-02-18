@@ -1,4 +1,0 @@
-====== Amazon Smile ======
-
-smile-amazon@harz.freifunk.net \\
-<decrypt>U2FsdGVkX18JIFCpBKBOsqC/Auge87FLrBshNKdStZc=</decrypt>

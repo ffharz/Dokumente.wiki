@@ -1,5 +1,0 @@
-==== Projekte ====
-
-hier die Dokumentation unserer Projekte
-~~NOCACHE~~
-<catlist projekte: -excludeOnTitle -noHead -sortAscending>
