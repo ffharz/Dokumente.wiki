@@ -1,5 +1,0 @@
-====== Projekt Braunlage ======
-
-^ Betreiber ^ Node ^ Beschreibung ^ Bild ^
-|Wurmberg Seilbahn|  –|Freifunker: Peter Spei| |
-| Tenne | - | Freifunker: Thomas Schmieder | |

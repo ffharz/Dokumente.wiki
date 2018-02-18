@@ -1,3 +1,0 @@
-==== Technik ====
-<nspages -h1 -subns -exclude:start>
-  * [[anleitungen:technik|Einstieg Freifunk-Technik]]

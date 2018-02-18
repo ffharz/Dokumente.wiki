@@ -1,4 +1,0 @@
-==== Technik Treffen vom 12.08.2017 ====
-
-|PAD |[[http://pad.harz.freifunk.net/public/Verein20170812BLB_Technik]] |
-|Sicherung |[[https://harz.freifunk.net/protokolle/Verein20170812BLB_Technik.html|Sicherung]] |

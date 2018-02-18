@@ -1,7 +1,0 @@
-==== Unser Verein  ====
-
-====== Freifunk Harz e.V. ======
-
-Wir haben am 7. März. 2015 den gemeinnützigen Verein Freifunk Harz gegründet. Es ist keine Vorraussetzung, im Verein [[verein:mitglied_werden|Mitglied]] zu sein, um bei Freifunk mitzumachen.
-~~NOCACHE~~
-<catlist verein: -maxDepth:1 -noHead -sortAscending>

@@ -1,6 +1,0 @@
-apt-get install vconfig \\
-
-wenn vconfig nicht gefunden, Paket "vlan" verwenden!
-
-vconfig/vlan add eth0 10 #dabei steht eth0 als LAN-Netzwerkdevice und kann anders heißen -> Siehe Befehl ifconfig \\
-vconfig/vlan rem eth0.10 #löchst das VLAN Gerät \\
