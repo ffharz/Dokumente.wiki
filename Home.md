@@ -1,4 +1,4 @@
-In dieser Wissenssammlung findest du Dokumente zu den Themen Technik, Organisation und Planung. Du kannst gerne weiteres Wissen beitragen oder Texte verbessern!
+# [-> zum Wiki <-](https://wiki.harz.freifunk.net/doku.php/start)
 
 ## Was ist Freifunk? 
 
